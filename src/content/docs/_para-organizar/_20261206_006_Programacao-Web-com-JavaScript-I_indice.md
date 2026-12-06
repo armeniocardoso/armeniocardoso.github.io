@@ -1,0 +1,416 @@
+# Índice - 006_Programacao-Web-com-JavaScript-I
+Gerado em: 06/12/2026
+
+## [20241009_006_Programacao-Web-com-JavaScript-I.md](./20241009_006_Programacao-Web-com-JavaScript-I.md)
+- Introdução à Disciplina de JavaScript
+  - A Importância da Teoria e da Prática
+  - Apresentação do Professor e Experiência de Mercado
+  - Prazos e Entregas de Trabalhos
+  - O Uso do Moodle e o Calendário Acadêmico
+  - Manual do Aluno e Regras da Instituição
+  - Dinâmica das Disciplinas e Ajustes de Calendário
+  - A Importância da Base Teórica
+  - A Presença Feminina na Tecnologia
+  - Trilha de Aprendizado e Material Didático
+  - Ritmo de Estudo e Organização
+  - Ferramentas de Desenvolvimento e CodeSandbox
+  - Mentalidade para Alunos com Conhecimento Prévio
+  - Preparação das Aulas e Entregas de Trabalhos
+
+## [20241011_006_Programacao-Web-com-JavaScript-I.md](./20241011_006_Programacao-Web-com-JavaScript-I.md)
+- Introdução ao JavaScript e Ambiente de Programação
+  - A Importância dos Fundamentos
+  - O Interpretador JavaScript
+  - Execução Passo a Passo
+  - Evolução da Linguagem e Boas Práticas
+  - Ambiente de Programação e Ferramentas do Desenvolvedor
+  - A Sintaxe e o Console do Navegador
+  - Ambientes de Programação e a Analogia da Piscina
+  - Profissionalização e Produtividade
+  - Ambientes Integrados de Desenvolvimento
+  - O Code Sandbox
+  - O Ambiente de Desenvolvimento CodeSandbox
+  - Escolha de IDEs e Contexto Profissional versus Acadêmico
+  - Criando um Projeto no CodeSandbox
+  - Conectando o JavaScript ao HTML
+  - Programação Imperativa e Sequência de Execução
+  - Diferença entre JavaScript, JSON e XML
+  - Entrada, Processamento e Saída de Dados
+  - O Caminho Feliz e a Visão do Programador
+  - A Fronteira entre Experiência do Usuário e Engenharia de Software
+  - Sintaxe Básica do JavaScript e Entrada de Dados
+  - A Importância dos Comentários no Código
+  - Processamento e Concatenação de Strings
+  - Saída de Dados e a Estrutura de Resolução de Problemas
+  - Boas Práticas na Nomeação de Variáveis
+  - Pseudocódigo versus Prática de Programação
+  - Estratégia de Aprendizado e Pseudocódigo
+  - Diferença entre Pseudocódigo e Comentários
+
+## [20241016_006_Programacao-Web-com-JavaScript-I.md](./20241016_006_Programacao-Web-com-JavaScript-I.md)
+- Legibilidade de Código e Boas Práticas em JavaScript
+  - Regras Básicas de Legibilidade
+  - Ferramentas e o Conceito de Indentação
+  - Blocos de Instruções e a Origem das Chaves
+  - O Uso do Ponto e Vírgula
+  - Comentários no Código
+  - O Uso de Comentários para Controle de Execução e Testes
+  - Comentários e a Performance do Código
+  - Contexto, Autoria e Boas Práticas em Comentários
+  - Tipos de Dados em JavaScript: String e Number
+  - O Padrão Americano na Programação
+  - Tipagem Dinâmica e Conversão Automática
+  - Notação Húngara e Impactos de Mudanças de Padrões
+  - Funções Prompt e Alert
+  - Entrada, Processamento e Saída
+  - Parâmetros e Argumentos
+  - Declaração de Variáveis: Let e Var
+  - A Metáfora da Área de Transferência
+  - Identificando Funções e Parâmetros
+  - Valores de Retorno
+  - Prática: Programa de Cálculo de Média
+  - Entrada, Processamento e Saída
+  - Precedência de Operadores Matemáticos
+  - O Problema da Concatenação de Strings
+  - Conversão de Dados com a Função Number
+  - O Comportamento Padrão das Funções
+  - O Erro Not a Number
+  - Proposta de Exercício Prático
+
+## [20241018_006_Programacao-Web-com-JavaScript-I.md](./20241018_006_Programacao-Web-com-JavaScript-I.md)
+- Aula de Lógica de Programação e JavaScript
+  - Entrada, Processamento e Saída
+  - Prática e Entrega de Trabalhos
+  - O Uso do Prompt
+  - Ambientes de Programação com JavaScript
+  - Operadores Aritméticos e Ordem de Precedência
+  - Uso de Parênteses nas Expressões
+  - Símbolos dos Operadores em JavaScript
+  - Operadores e Operandos
+  - Fluxos de Programação
+  - A Lógica do Fluxo Sequencial
+  - Prática de Cálculo de Índice de Massa Corporal
+  - Entrada de Dados e Experiência do Usuário
+  - Processamento e Cálculo do IMC
+  - A Importância do Teste e da Metodologia
+  - Formatação de Números e Autonomia do Programador
+  - Tratamento de Dados e Substituição de Caracteres
+  - Boas Práticas na Conversão de Tipos
+  - Ofuscação de Código e Legibilidade
+  - Calculadora de Gorjeta
+  - Evolução do Sistema: Dividindo a Conta
+  - Cálculo de Abastecimento de Combustível
+  - Entendendo a Notação de Ponto
+  - Tomada de Decisão: Álcool ou Gasolina
+  - Criação do Quarto Script no CodeSandbox
+  - Definindo as Entradas de Dados
+  - Processamento do Cálculo de Combustível
+  - Estrutura Condicional para a Saída
+  - Compartilhamento dos Códigos e Encerramento
+
+## [20241023_006_Programacao-Web-com-JavaScript-I.md](./20241023_006_Programacao-Web-com-JavaScript-I.md)
+- Aula de JavaScript: Declaração de Variáveis e Fundamentos
+  - Introdução e Objetivos da Etapa
+  - O Princípio do Algoritmo e o Público-Alvo
+  - A Evolução da Interface e a Transição para o HTML
+  - Entrada, Processamento e Saída no JavaScript
+  - Validação de Dados e Fluxo Sequencial
+  - A Teoria dos Sistemas e o Desenvolvimento de Software
+  - O Conceito de Funções e Bibliotecas
+  - O Conceito de Debug e Depuração
+  - Diferença entre Alert e Console.log
+  - Desempenho e a Analogia da Bicicleta
+  - Declaração de Variáveis com Let
+  - O Uso de Constantes com Const
+  - Anti-patterns e Números Mágicos
+  - Legibilidade de Código e Boas Práticas
+  - A Evolução do JavaScript e o Uso do Var
+  - Organização de Código e Escopo de Variáveis
+  - O Objeto Math e a Documentação Oficial
+  - O Uso de Inteligência Artificial e a Validação de Dados
+  - O Ceticismo Necessário com a Inteligência Artificial
+  - Funções e Objetos em JavaScript
+  - Configuração do Ambiente e Prazos
+  - Formas de Incluir JavaScript no HTML
+  - Ordem de Execução e o Atributo Defer
+  - Exercício Prático de Cálculo de Área
+
+## [20241025_006_Programacao-Web-com-JavaScript-I.md](./20241025_006_Programacao-Web-com-JavaScript-I.md)
+- Lógica de Programação: Validação de Dados e Fluxo Condicional
+  - Recapitulação e Motivação
+  - A Importância dos Conceitos Fundamentais
+  - Os Três Fluxos Básicos de Programação
+  - A Necessidade da Validação de Dados
+  - Implementando a Verificação no Fluxo
+  - Codificando o Fluxo Condicional
+  - Contexto Histórico: A Origem do JavaScript
+  - A Origem dos Blocos de Código e a Linguagem C
+  - Estruturas Condicionais e Blocos de Instrução
+  - O Tipo Number e Validação de Dados
+  - Exemplo Prático de Validação
+  - Escopo de Variáveis em Blocos
+  - Praticando no CodeSandbox
+  - Implementando a Lógica e Tratamento de Fluxos
+  - Depuração e a Diferença entre Alert e Console
+  - O Raciocínio Crítico e a Conversão de Temperatura
+  - Boas Práticas na Nomeação de Variáveis e Interação com o Usuário
+  - Validação de Dados e Processamento
+  - A Globalização e os Sistemas de Medidas
+  - Escopo de Variáveis e Blocos de Código
+  - Simplificando o Código com Template String
+  - Quebra de Linha no Template String
+  - Exercício Prático: Cálculo da Área de um Retângulo
+  - Operadores Lógicos e Relacionais
+  - Testes de Validação e Lógica Invertida
+  - Limitações do Prompt e Validação de Dados
+  - O Uso Correto do Comando Return
+  - Criando uma Função para Validação
+  - Exemplos Práticos de Validação
+  - Eficiência na Estrutura Condicional
+  - Avisos Finais e Soft Skills
+
+## [20241030_006_Programacao-Web-com-JavaScript-I.md](./20241030_006_Programacao-Web-com-JavaScript-I.md)
+- Fundamentos da Programação e Fluxo Condicional
+  - Avisos e Filosofia de Aprendizado
+  - Agenda da Aula
+  - Estrutura de Controle Condicional
+  - Sintaxe e Uso de Chaves
+  - Boas Práticas e Senso Crítico na Programação
+  - Liderança e Senso Crítico na Programação
+  - Sintaxe e Uso de Chaves
+  - Encadeamento de Condicionais
+  - Leitura e Interpretação do If
+  - Operadores Relacionais e Valores Booleanos
+  - Operadores de Igualdade no JavaScript
+  - Os Gêmeos Malignos e os Operadores Estritos
+  - Operadores de Igualdade e Tipos de Dados
+  - O Conceito de Falsy em JavaScript
+  - A Metáfora do Diabinho e do Anjinho
+  - Prática: Verificação de Números e Validação de Dados
+  - Lógica de Eliminação e Template Strings
+  - Prática: Verificação de Número Par ou Ímpar
+  - Tratamento do botão cancelar e valores falsy
+  - Clareza do código e conhecimento da linguagem
+
+## [20241101_006_Programacao-Web-com-JavaScript-I.md](./20241101_006_Programacao-Web-com-JavaScript-I.md)
+- Revisão do TP1 e Fundamentos de JavaScript
+  - Configuração do Ambiente e Primeiros Passos
+  - Execução de JavaScript no HTML e no Console
+  - Modularização e Arquivos Externos
+  - Declaração de Variáveis e Ciclo de Vida do Software
+  - Interação com o Usuário e Raciocínio Lógico
+  - O Vocabulário da Programação e Números Aleatórios
+  - Consultando a Documentação do JavaScript
+  - Implementando a Geração de Números Aleatórios
+  - Testando o Código e Validação de Entradas
+  - Saída de Dados com Template Strings
+  - Arredondamento de Valores
+  - Entendendo a Lógica da Fórmula
+  - O Conceito de Números Pseudoaleatórios e Sementes
+  - Vulnerabilidade e Previsibilidade
+  - Ajustando o Domínio dos Valores Gerados
+  - Aprofundando na Lógica e a Analogia da Prática
+  - Estrutura de Entrada, Processamento e Saída
+  - Até Onde Ir na Resolução dos Exercícios
+  - Diferença Entre Console e Interface do Usuário
+  - Arredondamento e Manipulação de Números
+  - Melhoria Contínua e Trabalho em Equipe
+  - Aplicando Fórmulas Matemáticas no Código
+  - Bibliotecas e Funções Matemáticas
+  - Cálculo de Energia Cinética
+  - Lógica de Conversão de Tempo
+  - Implementação da Conversão em JavaScript
+  - Considerações Finais sobre o Aprendizado
+
+## [20241106_006_Programacao-Web-com-JavaScript-I.md](./20241106_006_Programacao-Web-com-JavaScript-I.md)
+- Aula de JavaScript: Decisões e Operadores
+  - Introdução e Agenda
+  - Operadores de Atribuição e Incremento
+  - O Papel do Otimizador de Código
+  - Operadores Pré-fixados e Pós-fixados
+  - Combinação de Atribuição com Operadores Aritméticos
+  - Ordem de Precedência
+  - Diferença entre null e undefined
+  - Diferença entre Null e Undefined
+  - A Lógica por Trás do Undefined
+  - Testando Variáveis e o Conceito de Falsy
+  - Particularidades e Cuidados com o JavaScript
+  - Semelhanças e Comparações
+  - Determinismo e Domínio da Linguagem
+  - Prática e Reconhecimento de Padrões
+  - Exemplo Prático: Algoritmo de Votação
+  - Estruturação Lógica e Condicionais
+  - Validação de Limites e Testes de Código
+  - Ansiedade na Programação e Pensamento Computacional
+  - Validação de Entrada de Dados
+  - Exercício Prático da Fábrica de Doces
+  - Lógica de Validação e Operadores de Incremento
+  - Tratamento de Tipos e Problemas com Not-a-Number
+  - Diferenças entre Number, parseInt e Validações
+  - A Criatividade no Processo de Programação
+
+## [20241113_006_Programacao-Web-com-JavaScript-I.md](./20241113_006_Programacao-Web-com-JavaScript-I.md)
+- Introdução à Estrutura Switch e Planejamento de Estudos
+  - Abertura e Organização da Disciplina
+  - A Importância do Planejamento Realista
+  - O Conceito de Switch e a Analogia do Comutador
+  - Estrutura e Funcionamento do Switch
+  - Avaliação de Valores e o Uso do Break
+  - Boas Práticas e Legibilidade de Código
+  - Lidando com Variáveis e Tipos Numéricos
+  - O Desvio Condicional Switch
+  - Domínio de Valores e Analogias
+  - Sintaxe e a Importância do Break
+  - Comparação: If-Else vs Switch
+  - Amadurecimento na Programação e Senso Crítico
+  - Introdução à Classe Date
+  - Sintaxe e Construtores de Data em JavaScript
+  - Métodos de Extração de Data e Hora
+  - Refatorando Condicionais com Switch
+  - Limitações do Switch e Boas Práticas
+  - Tratamento de Valores Nulos e Indefinidos
+  - Exemplo Prático de Switch com Datas
+  - Avisos Finais e Exercícios
+  - Análise de Imagens de Faixas de Valor e Encerramento
+
+## [20241122_006_Programacao-Web-com-JavaScript-I.md](./20241122_006_Programacao-Web-com-JavaScript-I.md)
+- Introdução à Programação e Funções
+  - Planejamento da Disciplina
+  - Antecipação do Conteúdo
+  - O Conceito de Funções
+  - Blocos de Código e a Metáfora do Canivete Suíço
+  - A Importância da Nomenclatura
+  - O Hábito de Fazer Anotações
+  - Reaproveitamento e Bibliotecas
+  - Pensamento Computacional e Teoria
+  - Comunicação e Técnica na Programação
+  - A Importância da Prática e a Metáfora Musical
+  - Construindo a Base
+  - Criando a Primeira Função
+  - Funções com Parâmetros
+  - Funções Nativas e Funções Customizadas
+  - A Importância da Curiosidade e do Compartilhamento
+  - Parâmetros, Argumentos e Limites da Linguagem
+  - Tipos de Dados e Validação
+  - Formatação de Strings e Elevação de Funções
+  - O Conceito de Bibliotecas de Funções
+  - O Método de Trabalho na Programação e a Saída de Dados
+  - A Estrutura e a Utilidade das Funções
+  - Exemplos Práticos de Funções Complexas
+  - Bibliotecas e a Matemática na Programação
+  - O Uso de Bibliotecas de Terceiros versus Desenvolvimento Próprio
+  - Boas Práticas e Criação de Bibliotecas
+  - Criando a Função de Validação
+  - Simplificando a Sintaxe
+  - Tratando Espaços em Branco com Trim
+
+## [20241127_006_Programacao-Web-com-JavaScript-I.md](./20241127_006_Programacao-Web-com-JavaScript-I.md)
+- Introdução ao Document Object Model
+  - Transição para Entradas via HTML
+  - O Conceito de DOM
+  - Manipulando o DOM com JavaScript
+  - Boas Práticas de Nomenclatura
+  - O Idioma no Desenvolvimento de Software
+  - Exemplo Prático de Código
+  - Refatoração de Variáveis e Simplificação de Condicionais
+  - Manipulação do DOM com innerHTML
+  - A Metáfora do Jarro e a Referência do Objeto
+  - Entendendo a Propriedade innerHTML na Prática
+  - Diferença entre innerHTML e innerText
+  - Substituição e Acúmulo de Conteúdo
+  - Eventos e Elementos HTML
+  - Vinculação de Elementos via JavaScript
+  - Jogo de Dados e Estrutura HTML
+  - Lógica do JavaScript e Números Aleatórios
+  - Relembrando Strings e o Método indexOf
+  - Exercício Prático de Validação de Formulário
+  - Implementando a Validação no JavaScript
+  - Comportamento de Formulários e a Tecla Enter
+  - Próximos Passos
+  - Aplicação Geradora de Números da Mega-Sena
+  - Informações sobre o Assessment e Encerramento
+
+## [20241129_006_Programacao-Web-com-JavaScript-I.md](./20241129_006_Programacao-Web-com-JavaScript-I.md)
+- Aula de JavaScript: Preparação para o Assessment e Manipulação do DOM
+  - Orientações sobre Prazos e Entregas
+  - Estrutura e Nível de Dificuldade do Assessment
+  - Trabalho em Grupo e Prevenção ao Plágio
+  - Testes e Validação do Código
+  - Regras para a Reentrega
+  - Prática com o Document Object Model
+  - Criando a Lógica em JavaScript
+  - Manipulação de Elementos e Boas Práticas
+  - O Objeto Math e Geração de Números Aleatórios
+  - Estruturando o Aplicativo da Mega-Sena
+  - Validação de Entradas
+  - Estruturas de Repetição e Lógica de Geração
+  - Evitando Números Repetidos com indexOf
+  - O funcionamento interno das ferramentas e a metáfora do buffet
+  - Lógica de repetição e acumulação de valores
+  - Pesquisa de strings com indexOf
+  - Boas práticas com constantes e decremento de laço
+  - Diferença entre value, innerHTML e innerText
+  - Exercício prático: Diagnóstico de orçamento
+  - Orientações Finais e Encerramento
+
+## [20241204_006_Programacao-Web-com-JavaScript-I.md](./20241204_006_Programacao-Web-com-JavaScript-I.md)
+- Aula de Preparação para o Assessment
+  - O Papel do Assessment no Trimestre
+  - Comunicação e Prazos
+  - Estrutura do Assessment e Primeiro Bloco de Questões
+  - Segundo Bloco de Questões
+  - Terceiro Bloco de Questões
+  - Validações e Exercícios Práticos
+  - O Document Object Model e Manipulação de Datas
+  - Validação de Formulários
+  - Calculadora de Diferença Entre Datas
+  - Prazos e Estratégias para o Assessment
+  - Processo de Correção
+  - Depuração de Código e Amadurecimento Cognitivo
+  - O DevTools e os Navegadores
+  - Laboratório Prático de Depuração
+  - O Uso do Console.log
+  - Pontos de Interrupção e Execução Passo a Passo
+  - Identificando e Corrigindo Erros no Código
+  - A Ferramenta de Observação (Watch)
+  - Depuração no Projeto Lista de Tarefas
+  - Considerações Finais e Orientações para o Assessment
+
+## [20241206_006_Programacao-Web-com-JavaScript-I.md](./20241206_006_Programacao-Web-com-JavaScript-I.md)
+- Construção do Jogo da Velha com JavaScript
+  - A Função do Return e Boas Práticas
+  - Estruturação Inicial do Jogo da Velha
+  - Lógica de Alternância de Jogadores
+  - Manipulação do DOM e Imagens de Fundo
+  - Identificação de Falhas e Próximos Passos
+  - Lógica de Comparação das Casas
+  - Detalhamento e Estilização do Código
+  - Verificação do Ganhador
+  - Integrando a Verificação na Lógica Principal
+  - Reiniciando o Jogo
+  - O Processo de Aprendizado na Programação
+  - Manipulação Dinâmica de CSS via JavaScript
+  - Aplicações Práticas e o Document Object Model
+  - Lógica de Fim de Jogo e Reinício
+  - A Diferença entre if, else if e else
+  - O Operador Ternário
+  - A Função Confirm
+  - Considerações Finais e Próximos Passos
+
+## [20241211_006_Programacao-Web-com-JavaScript-I.md](./20241211_006_Programacao-Web-com-JavaScript-I.md)
+- Aula de JavaScript e Orientações para o Assessment
+  - Reta Final e Dedicação ao Assessment
+  - Estrutura de Arquivos e Validações
+  - Orientações sobre Questões Específicas
+  - A Lógica da Fábrica de Doces e Otimização
+  - Validações nos Exercícios e Processo de Avaliação
+  - O Desafio da Lógica e a Importância de Calibrar a Mira
+  - Dinâmica da Semana de Entregas e Encerramento
+
+## [20241218_006_Programacao-Web-com-JavaScript-I.md](./20241218_006_Programacao-Web-com-JavaScript-I.md)
+- Encerramento da Disciplina e Avaliações
+  - Prazos e Correções das Avaliações
+  - Questões em Branco e Processo de Avaliação
+  - Sugestões para o Recesso e Próximo Trimestre
+  - Simplicidade nas Entregas e Nivelamento da Turma
+  - Encerramento e Votos de Boas Festas

@@ -1,0 +1,425 @@
+# Índice - 001_Logica-Computacao-e-Algoritmos
+Gerado em: 05/12/2026
+
+## [20210720_001_Logica-Computacao-e-Algoritmos.md](./20210720_001_Logica-Computacao-e-Algoritmos.md)
+- Introdução à Lógica de Programação e Algoritmos
+  - A Importância da Prática e da Constância
+  - A Modalidade Live e a Presença
+  - A Construção da Base e a Escolha do Python
+  - Apresentação do Professor
+  - Ferramentas e Metodologia de Ensino
+  - O Modelo de Competências e o Escopo da Disciplina
+  - A Natureza da Disciplina de Lógica e Algoritmos
+  - A Jornada de Aprendizado e a Resolução de Problemas
+  - Ferramentas de Estudo e Interação
+  - A Biblioteca Virtual O'Reilly Safari
+  - Manuais da Instituição e Uso do Google Drive
+  - Calendário e Entregas de Trabalhos
+  - O Assessment e o Processo de Arguição
+  - Resolução de Problemas e Pensamento Computacional
+  - O Conceito de Pensamento Computacional
+  - Definições e Pesquisas sobre o Tema
+  - Visões de Diferentes Cientistas
+  - Características do Pensamento Computacional
+  - Qualidades e Atitudes Necessárias
+  - Os Quatro Pilares do Pensamento Computacional
+  - Decomposição
+  - Reconhecimento de Padrões
+  - Abstração
+  - Algoritmo
+  - Aplicação Prática no Dia a Dia
+  - A Aplicação da Decomposição
+  - O Conceito de Abstração
+  - Reconhecimento de Padrões
+  - Algoritmos no Cotidiano
+  - A Utilização do Pensamento Computacional
+  - Desmistificando o Pensamento Computacional
+  - Exemplos de Atividades Desplugadas
+  - Pensamento Computacional e Inteligência Artificial
+  - O Processamento de Dados e o Raciocínio Humano
+  - Estruturação de Algoritmos e Encerramento
+
+## [20210722_001_Logica-Computacao-e-Algoritmos.md](./20210722_001_Logica-Computacao-e-Algoritmos.md)
+- Introdução à Lógica e Pensamento Computacional
+  - O Pensamento Computacional e a Programação
+  - O Conceito de Lógica
+  - A Lógica na Programação
+  - Premissas e Afirmações
+  - Validação de Regras de Negócio
+  - Argumentos Dedutivos e Falácias
+  - A Importância dos Dados
+  - Falhas no Argumento Dedutivo
+  - Raciocínio Indutivo e Probabilidade
+  - Raciocínio Indutivo e Análise de Dados
+  - O Propósito do Pensamento Computacional
+  - Confiabilidade e Validação de Dados
+  - Testes de Software e Previsão de Cenários
+  - A Lógica Booleana
+  - Proposições e Regras de Negócio
+  - A Importância da Clareza nas Proposições
+  - A Programação e o Entendimento do Negócio
+  - A Necessidade de Adaptação ao Jargão Técnico
+
+## [20210727_001_Logica-Computacao-e-Algoritmos.md](./20210727_001_Logica-Computacao-e-Algoritmos.md)
+- Programação Visual e Introdução ao Python
+  - A Dinâmica da Disciplina e o Pensamento Computacional
+  - A Ferramenta Code.org e a Programação Visual
+  - O Perfil do Profissional de Tecnologia
+  - Conceitos de Linguagens de Programação
+  - Introdução ao Python e Ambientes de Desenvolvimento
+  - Primeiros Passos com a Função Print e Input
+  - Formatação de Strings com F-String
+  - Linguagens de Alto Nível versus Baixo Nível
+  - O Uso de Variáveis e a Função Format
+  - Operadores Aritméticos Básicos
+  - Conversão de Tipos de Dados
+  - Validação de Dados e Prevenção de Erros
+  - Legibilidade do Código e Trabalho em Equipe
+  - Tipos de Dados e Produtividade no Python
+  - Utilizando o Google Colab
+  - Resolução de Exercícios e Precedência Matemática
+  - Ferramentas de Desenvolvimento e Avaliação
+  - A Dinâmica das Avaliações e a Importância dos Exercícios
+  - Estrutura e Formato de Entrega do TP1
+  - A Plataforma Code.org e o Acompanhamento Prático
+  - O Papel dos Exercícios na Construção do Conhecimento
+
+## [20210729_001_Logica-Computacao-e-Algoritmos.md](./20210729_001_Logica-Computacao-e-Algoritmos.md)
+- Introdução à Programação e Jornada de Aprendizado
+  - A Dinâmica da Disciplina
+  - Avaliações e Prática
+- Fundamentos de Funções
+  - Pilares do Pensamento Computacional
+  - O Tamanho Ideal de uma Função
+  - A Importância da Validação de Dados
+  - Estrutura e Reutilização
+  - Exemplos Práticos de Entradas e Processamento
+  - Declarando Funções em Python
+  - A Importância da Clareza e Reutilização das Funções
+  - A Escolha dos Nomes na Programação
+  - Boas Práticas com Variáveis e Cálculos
+  - Criando e Estruturando uma Função no Python
+  - Utilizando a Função e Formatando a Saída
+  - A Ordem de Declaração das Funções
+  - O Uso da Documentação e o Fim da Decoreba
+  - Importando Bibliotecas e o Estilo de Nomenclatura do Python
+  - Trabalhando com Datas e Máscaras de Formatação
+  - Executando a Função e a Questão do Fuso Horário
+  - Desafio Prático e Resumo da Aula
+  - Bibliotecas e Funções em Python
+  - Operadores e Valores Booleanos
+  - Expressões Lógicas na Prática
+  - Conjunção, Disjunção e Negação
+  - A Base Eletrônica e Histórica da Computação
+  - Ordem de Execução e Atribuição de Variáveis
+  - Unindo Funções e Expressões Lógicas
+  - Decomposição de Padrões e Abstração
+  - Agrupamento de Funcionalidades
+  - Regras de Negócio e Expressões Lógicas
+  - Introdução às Estruturas Condicionais
+  - Lendo Expressões e Executando Condições
+  - Orientações Finais e Prática de Exercícios
+
+## [20210803_001_Logica-Computacao-e-Algoritmos.md](./20210803_001_Logica-Computacao-e-Algoritmos.md)
+- Desenvolvimento de Programação em Python
+  - Organização da Disciplina e Exercícios
+  - Lógica e Previsibilidade na Programação
+  - Estruturas Condicionais e o Comando If
+  - Exemplo Prático de Implementação
+  - Estruturas de Desvio Condicional na Prática
+  - O Parâmetro End na Função Print
+  - Tratamento de Strings com Casefold
+  - Eficiência: Múltiplos Ifs versus If e Else
+  - Encadeamento com Elif e a Ausência do Switch no Python
+  - Exemplo Prático: Diagnóstico de Passageiro
+  - Cálculo do Índice de Massa Corporal
+  - Formatação e Finalização do Algoritmo de IMC
+  - Algoritmo de Abastecimento de Combustível
+  - Cálculo de Litros e Arredondamento
+  - Tratamento de Excedentes e Cálculo de Troco
+  - Referências Bibliográficas
+  - Algoritmo de Cálculo de Gorjeta com Validação
+  - Cálculo da Gorjeta e Escopo de Variáveis
+  - Escopo de Variáveis e Alocação em Memória
+  - Encerramento da Aula
+
+## [20210805_001_Logica-Computacao-e-Algoritmos.md](./20210805_001_Logica-Computacao-e-Algoritmos.md)
+- Estruturas de Repetição e Lógica de Programação
+  - Próximos Passos e Exercícios
+  - Revisão das Construções Algorítmicas Básicas
+  - A Importância dos Comentários e Variáveis
+  - Estruturas Condicionais e Expressões Lógicas
+  - Simplificação de Código e o IF Ternário
+  - A Cultura das Linguagens de Programação
+  - A Bagagem do Programador e a Racionalidade
+  - Iterações e Laços de Repetição
+  - A Técnica do While
+  - Outras Estruturas de Repetição
+  - O Laço For
+  - Exemplo Prático de Iteração
+  - Más Práticas e o While True
+  - O problema do loop infinito e o comando break
+  - Variáveis de controle como alternativa ao break
+  - O comando continue e o refinamento do código
+  - O uso do else com o comando while
+  - Preparação para os exercícios e o TP3
+  - Desafios de Lógica e Matemática
+  - Avaliação e Classificação dos Exercícios
+  - Próximos Passos e Mini-Projetos
+  - Encerramento da Aula
+
+## [20210810_001_Logica-Computacao-e-Algoritmos.md](./20210810_001_Logica-Computacao-e-Algoritmos.md)
+- Revisão de Exercícios e Práticas de Programação
+  - O Objetivo do Pente-Fino
+  - O Processo de Aprendizado e a Revisão de Código
+  - A Programação como uma Atividade Envolvente
+  - Escolhas de Carreira e Autodescoberta
+  - Organização dos Exercícios e Abordagem Técnica
+
+## [20210812_001_Logica-Computacao-e-Algoritmos.md](./20210812_001_Logica-Computacao-e-Algoritmos.md)
+- Aula de Programação e Algoritmos
+  - Revisão do Exercício de Validação de Data
+  - Refinamento e Legibilidade do Código
+  - A Importância da Otimização na Vida Profissional
+  - O Ambiente de Trabalho e o Pensamento Computacional
+  - Algoritmo do Caixa Eletrônico e Criatividade
+  - Lógica de Entrada e Contadores
+  - A Metáfora das Peneiras
+  - Inicialização das Variáveis
+  - Estrutura de Repetição e Filtragem
+  - Decomposição do Valor de Saque
+  - Iterações com Elif
+  - Revisão do Fluxo de Execução
+  - Formatação de Saída e Teste
+  - Considerações Finais sobre o Algoritmo
+  - O Uso de Listas e a Criatividade na Programação
+  - A Importância da Divisão Inteira
+  - O Desafio do Caixa Eletrônico Plus Plus
+  - Refatorando o Código com Funções
+  - Melhorando a Interface de Saída
+  - Gerenciamento de Estoque e Escopo de Variáveis
+  - Próximos Passos e Encerramento
+
+## [20210817_001_Logica-Computacao-e-Algoritmos.md](./20210817_001_Logica-Computacao-e-Algoritmos.md)
+- Programação em Python e Estruturas de Dados
+  - Organização da Disciplina e Revisão
+  - O Assunto da Aula e a Importância da Prática
+  - O Papel das Variáveis
+  - Coleções e Estruturas de Dados
+  - O Índice Zero e o Gerenciamento de Memória
+  - Indexação e Memória
+  - Listas e Índices Múltiplos
+  - Funções e Manipulação de Listas
+  - Busca em Listas e Conversão de Tipos
+  - Remoção de Elementos
+  - Iterações com o Laço For
+  - Manipulação de Strings como Listas
+  - A Função Range
+  - Iteração e Indexação de Listas
+  - Busca de Índices em Listas
+  - Orientações para os Exercícios
+
+## [20210819_001_Logica-Computacao-e-Algoritmos.md](./20210819_001_Logica-Computacao-e-Algoritmos.md)
+- Aula de Programação: Estruturas de Dados e Strings
+  - Organização da Disciplina e Exercícios
+  - Revisão de Listas e Introdução a Strings
+  - Casos de Uso Avançados para Strings
+  - Manipulação Básica de Strings em Python
+  - Funções de Formatação de Strings
+  - Contagem e Busca em Strings
+  - Verificação de Início e Fim de Strings
+  - Validação de Arquivos e Contagem de Diretórios
+  - Tratamento de Barras Invertidas em Caminhos
+  - Validação de Caracteres com Métodos de String
+  - Conversão de Tipos vs Validação de Caracteres
+  - Desafios na Validação de Nomes
+  - Formatação Avançada com F-Strings
+  - Manipulação de Espaços em Branco
+  - Conversão de Strings com Espaços e o Desafio do Programador Poliglota
+  - Diferença entre Trim e Strip
+  - Listas Numéricas e a Função Range
+  - Versatilidade na Manipulação de Dados
+  - Gerando Listas com Parâmetros Específicos
+  - Compreensão de Listas
+  - Fatiamento de Listas
+  - Copiando Listas e o Parâmetro de Passo
+  - Encerramento da Aula e Considerações Finais
+
+## [20210824_001_Logica-Computacao-e-Algoritmos.md](./20210824_001_Logica-Computacao-e-Algoritmos.md)
+- Programação Modular e Boas Práticas
+  - Entregas e Orientações sobre os Trabalhos Práticos
+  - Ferramentas de Desenvolvimento e Compartilhamento de Código
+  - Metodologia de Ensino e Discussão de Código
+  - Introdução às Funções e Boas Práticas
+  - Nomenclatura de Funções e Passagem de Parâmetros
+  - Aprimorando a Utilidade das Funções
+  - Diferença entre Parâmetro e Argumento
+  - Tipos de Argumentos e Tipagem Dinâmica
+  - Trabalhando com Argumentos Posicionais
+  - Boas Práticas e Escopo de Variáveis
+  - Argumentos Nomeados ou de Palavra-Chave
+  - Argumentos de Palavra-Chave e a Regra da Simplicidade
+  - Valores Padrão em Parâmetros
+  - Cuidados com a Ordem dos Parâmetros
+  - Escopo e Passagem de Parâmetros
+  - Retorno de Valores em Funções
+  - O Idioma na Programação: Português ou Inglês?
+  - Implementando a Função de Formatação
+  - Adicionando Parâmetros Opcionais
+  - O Problema do Espaçamento com Parâmetros Opcionais
+  - A Pegadinha da Ordem dos Parâmetros
+  - Erros Comuns na Passagem de Argumentos
+  - Restrições de Sintaxe e Soluções Alternativas
+  - Exercícios e Encerramento
+
+## [20210826_001_Logica-Computacao-e-Algoritmos.md](./20210826_001_Logica-Computacao-e-Algoritmos.md)
+- Funções Parte 3 e Manipulação de Listas
+  - Passagem de Listas como Parâmetros
+  - Exemplo Prático de Impressão 3D
+  - Utilizando While, Pop e Append
+  - Efeitos Colaterais na Modificação de Listas
+  - Modularização e Organização do Código
+  - A Regra dos Três Passos e o Refinamento Sucessivo
+  - Benefícios do Uso de Funções e a Conquista da Montanha
+  - O Perigo das Funções de Uma Linha e o Encadeamento Excessivo
+  - Evitando a Modificação de Listas Originais com Slice Notation
+  - Programas Trabalhosos versus Algoritmos Ruins
+  - Passagem de Quantidade Variável de Argumentos
+  - Argumentos Variáveis em Funções
+  - Trabalhando com Tuplas e Múltiplos Argumentos
+  - Exercício Prático: Relatório de Dados de Pessoas
+  - Abordagens de Resolução e Modularização
+  - Orientações para Entrega do TP3
+  - Regras de Entrega do Trabalho Prático 3
+  - Formatação e Simplicidade na Entrega
+  - Encerramento da Aula
+
+## [20210831_001_Logica-Computacao-e-Algoritmos.md](./20210831_001_Logica-Computacao-e-Algoritmos.md)
+- Leitura e Escrita de Arquivos com Python
+  - Introdução e Materiais da Disciplina
+  - Ferramentas e Entrega de Trabalhos
+  - A Importância da Manipulação de Arquivos e Tolerância a Falhas
+  - Aplicações Práticas e Análise de Dados
+  - Diferentes Abordagens para Abertura de Arquivos
+  - O Conceito de Path
+  - O Conceito de Path e Sistemas Operacionais
+  - Uso de Barras em Caminhos de Arquivos
+  - Caminhos Relativos e Absolutos
+  - Processamento de Arquivos Linha a Linha
+  - Construindo Listas a Partir de Arquivos
+  - Manipulação de Linhas e Espaços
+  - Cuidados com o Tamanho do Arquivo e Memória
+  - Gravando Dados em Arquivos
+  - O Modo de Escrita
+  - O Modo de Anexo
+  - Projeto Prático Agenda de Contatos
+  - Organização e Gestão de Tempo
+  - A Jornada de Aprendizado e o Esforço Pessoal
+  - Acessando Arquivos do Google Drive pelo Google Colab
+  - Importando a Biblioteca e Montando o Drive
+  - Definindo o Caminho do Arquivo e Manipulação
+  - O Processo de Autenticação de Segurança
+  - Encerramento e Próximos Passos
+
+## [20210902_001_Logica-Computacao-e-Algoritmos.md](./20210902_001_Logica-Computacao-e-Algoritmos.md)
+- Aula de Programação: Tratamento de Exceções
+  - Contextualização e Reta Final da Disciplina
+  - A Importância de Tirar Dúvidas e a Postura na Programação
+  - Introdução ao Tratamento de Exceções
+  - O Caminho Feliz vs. O Caminho das Exceções
+  - Como o Python Lida com Exceções
+  - O Bloco Try Except
+  - Exemplo Prático e Produtividade do Usuário
+  - Entendendo o Traceback e a Experiência do Usuário
+  - A Estrutura Try e Except
+  - Segurança da Informação e o Uso de Logs
+  - Identificando Onde Tratar Exceções
+  - Tratamento de Erros em Processamentos Longos
+  - Validação de Entrada de Dados e Experiência do Usuário
+  - Refatorando o Código e Evitando o While True
+  - Refinando a Lógica de Validação
+  - Tratamento de Exceções e Segurança
+  - Manipulação de Arquivos e Prevenção de Falhas
+  - Analisando Textos e o Projeto Gutenberg
+  - Boas Práticas para Mensagens de Erro
+  - Exercício Prático e Revisão de Conteúdo
+  - Dinâmica das Próximas Aulas e Encerramento
+
+## [20210909_001_Logica-Computacao-e-Algoritmos.md](./20210909_001_Logica-Computacao-e-Algoritmos.md)
+- Análise de Dados e Visualização Gráfica com Python
+  - Introdução à Etapa 8 e Avisos Iniciais
+  - O Propósito da Análise de Dados
+  - Fontes e Formatos de Dados
+  - A Biblioteca Matplotlib
+  - Instalação e Configuração no Ambiente de Desenvolvimento
+  - Criando o Primeiro Gráfico
+  - Variações de Sintaxe e Subplots
+  - Trabalhando com Subplots e Múltiplos Gráficos
+  - Exemplo Prático de Evolução de Dados
+  - Corrigindo o Alinhamento dos Eixos
+  - Customização e Estilos Visuais
+  - Gráficos de Barra e Pizza
+  - Exercício Prático de Análise de Dados Eleitorais
+  - Ferramentas e Preparação dos Dados
+  - Retorno de Múltiplas Variáveis em Python
+  - Análise de Gênero e Geração de Gráficos
+  - A Curva de Aprendizado com Bibliotecas de Dados
+  - Orientações sobre Trabalhos e Ética nas Avaliações
+  - Prazos, Dificuldades e o Verdadeiro Propósito do Estudo
+
+## [20210915_001_Logica-Computacao-e-Algoritmos.md](./20210915_001_Logica-Computacao-e-Algoritmos.md)
+- Tecnologias de Programação e Paradigmas
+  - Encerramento do Trimestre e Avaliações
+  - O Foco da Etapa 9
+  - Ferramentas e Paradigmas de Programação
+  - Classificação das Linguagens
+  - A Evolução do Python e as Demandas de Mercado
+  - A Versatilidade da Programação nas Carreiras de TI
+  - A Dinâmica do Conhecimento e a Organização do Código
+  - Exemplos de Programação Imperativa
+  - A História da Linguagem C e o Legado de Dennis Ritchie
+  - Paradigmas de Programação: Imperativo e Declarativo
+  - O Paradigma Procedural e a História da TI no Brasil
+  - Programação Funcional e a Evolução das Linguagens
+  - Orientação a Objetos e a Gestão de Carreira na Programação
+  - O Ecossistema das Linguagens e a Escolha da Ferramenta Ideal
+  - A Trajetória Profissional e o Contexto das Linguagens
+  - O Pragmatismo Técnico e a Falsa Perfeição das Linguagens
+  - Programação Orientada a Objetos e Gestão de Carreira
+  - Evolução Histórica das Principais Linguagens de Programação
+  - A Escolha da Linguagem de Programação e o Índice TIOBE
+  - Análise de Popularidade e Nichos de Mercado
+  - Interpretação Inteligente dos Dados
+  - Ferramentas de Análise de Tecnologias
+  - Orientações sobre o Assessment
+  - Prazos e Segunda Chance de Entrega
+  - Orientações sobre o Assessment
+  - Encerramento
+
+## [20210916_001_Logica-Computacao-e-Algoritmos.md](./20210916_001_Logica-Computacao-e-Algoritmos.md)
+- Orientações sobre o Assessment
+  - Questão 1: Pensamento Computacional
+  - Questão 2: Tecnologias do Cotidiano
+  - Questão 3: Diagnóstico Financeiro
+  - Questão 4: Juros Compostos e Gráficos
+  - Questão 5: Análise de Dados com Arquivo CSV
+  - Validação de Dados e Foco no Essencial
+  - Exemplos de Entrada e Saída
+  - Estruturação das Funções no Código
+  - Formato de Entrega dos Arquivos
+  - Dinâmica do Assessment e Arguição
+  - Dicas para a Resolução das Questões
+  - Organização de Funções e Gráficos
+  - Capturas de Tela e Nomenclatura de Arquivos
+  - Dinâmica de Correção e Avaliação
+  - Laços de Repetição e Funções de Cálculo
+  - Nomenclatura de Variáveis e Saída de Dados
+  - Estratégia de Resolução do Assessment
+
+## [20210921_001_Logica-Computacao-e-Algoritmos.md](./20210921_001_Logica-Computacao-e-Algoritmos.md)
+- Entrega do Assessment e Fechamento de Ciclo
+  - O Diferencial da Instituição
+  - Orientações sobre a Entrega e Reentrega
+  - O Valor do Esforço e da Educação
+  - Dinâmica de Avaliação e Prazos
+  - Próximos Passos

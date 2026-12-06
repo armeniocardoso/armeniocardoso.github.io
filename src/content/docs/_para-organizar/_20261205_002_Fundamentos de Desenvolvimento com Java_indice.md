@@ -1,0 +1,445 @@
+# Índice - 002_Fundamentos de Desenvolvimento com Java
+Gerado em: 05/12/2026
+
+## [20260720_002_Fundamentos de Desenvolvimento com Java.md](./20260720_002_Fundamentos de Desenvolvimento com Java.md)
+- Aula de Introdução à Linguagem Java
+  - Visão Geral do Bloco e Metodologia
+  - Preparação do Ambiente e Trilha de Aprendizagem
+  - Origens e Relevância da Linguagem Java
+  - Características Principais e Paradigma Orientado a Objetos
+  - Pilares da Orientação a Objetos e Abstração
+  - Java e Inteligência Artificial
+  - Encapsulamento e Polimorfismo na Prática
+  - História e Versões da Linguagem Java
+  - Compilação e a Máquina Virtual Java
+  - Preparação do Ambiente de Desenvolvimento
+  - Ferramentas e Padrões da Disciplina
+  - O Papel do Maven
+  - Inteligência Artificial no Desenvolvimento de Software
+  - O Desconforto com o Código Gerado e a Aprendizagem
+  - O Ambiente de Execução e o JDK
+  - A Importância de Usar as Ferramentas Corretas
+  - A Escolha da Ferramenta de Desenvolvimento
+  - IntelliJ IDEA e Padronização com Maven
+  - Criando o Primeiro Projeto no IntelliJ
+  - Estrutura Básica de uma Classe Java
+  - O Método Principal e a Execução do Código
+  - Capturando a Entrada do Usuário com Scanner
+  - Considerações Finais sobre a Linguagem Java
+
+## [20260722_002_Fundamentos de Desenvolvimento com Java.md](./20260722_002_Fundamentos de Desenvolvimento com Java.md)
+- Fundamentos da Linguagem Java
+  - A Importância da Sintaxe e das Bibliotecas
+  - O Ecossistema Java e Arquivos JAR
+  - Documentação da Linguagem
+  - Pacotes Principais e Extensões
+  - Bibliotecas Open Source e Segurança
+  - Organização em Bibliotecas, Pacotes e Classes
+  - Criando Pacotes e Classes na Prática
+  - Importação de Classes e Entrada de Dados
+  - Pacotes, Imports e Métodos
+  - Bibliotecas Nativas e o Repositório Maven
+  - Compartilhamento de Código e Bibliotecas de Terceiros
+  - A Escolha da Linguagem como Ferramenta de Engenharia
+  - Criação de Classes e Interfaces Gráficas com JOptionPane
+  - Caixas de Diálogo e Janela Pai
+  - Importação de Classes: O Cirurgião e a Rede de Pesca
+  - Entrada de Dados com JOptionPane
+  - Constantes versus Literais
+  - Comentários e Formatação de Código
+  - Estrutura da Classe e Modificadores de Visibilidade
+  - O Método Main e seus Componentes
+  - Criando Métodos Adicionais
+  - Métodos e Tipos de Retorno
+  - Identificadores e Convenções da Linguagem Java
+  - Próximos Passos e Dicas de Estudo
+  - O Uso de Inteligência Artificial na Programação
+
+## [20260727_002_Fundamentos de Desenvolvimento com Java.md](./20260727_002_Fundamentos de Desenvolvimento com Java.md)
+- Programação em Java: Sintaxe e Estrutura de Sistemas
+  - Introdução e Agenda da Aula
+  - Teoria dos Sistemas na Programação
+  - Exemplo Prático: Fluxo de Caixa
+  - Implementação em Java: Ano Bissexto
+  - Tipos de Dados em Java
+  - Tipos de Dados e Restrições de Memória
+  - Literais e Tipos Padrão
+  - Precisão Financeira e Tipagem Forte
+  - A Estrutura da Atribuição de Variáveis
+  - Limites de Capacidade e o Sufixo L
+  - Legibilidade de Números Grandes
+  - O Sufixo F para Números Reais
+  - Entradas Dinâmicas versus Literais
+  - Espaço em Memória e Precisão
+  - Caracteres e o Padrão Unicode
+  - Caracteres e a Tabela Unicode
+  - Caracteres de Escape
+  - Comparação entre char e String
+  - O Tipo Primitivo boolean
+  - Declaração de Variáveis e Alocação de Memória
+  - Variáveis de Valor e Variáveis de Referência
+  - Capacidade dos Tipos e Conversão de Dados
+  - Expressões Aritméticas e Promoção Automática
+  - O Conceito de Cast e a Coerção de Dados
+  - Exemplos Práticos de Cast e Promoção de Tipos
+  - Comparação entre Promoção Implícita e Cast Explícito
+  - Introdução ao Debug e Depuração de Código
+  - Como Utilizar Breakpoints e Controles de Execução
+  - Encerramento e Orientações Finais
+
+## [20260729_002_Fundamentos de Desenvolvimento com Java.md](./20260729_002_Fundamentos de Desenvolvimento com Java.md)
+- Sintaxe da Linguagem Java e Boas Práticas
+  - A Importância dos Identificadores
+  - Estrutura e Criação de Métodos
+  - Responsabilidade e Retorno de Métodos
+  - Validação Prévia de Parâmetros
+  - Indentação e Comentários
+  - Modificadores de Visibilidade
+  - Métodos Estáticos e Dinâmicos
+  - Convenções e Tipos de Métodos
+  - Prática de Sintaxe de Criação de Métodos
+  - Diferença Prática entre Métodos Dinâmicos e Estáticos
+  - Operadores Aritméticos
+  - Operadores Unários e Ordem de Precedência
+  - Boas Práticas e Clareza de Código
+  - Operadores Relacionais
+  - Operadores Lógicos Curtos e Longos
+  - Exemplos Práticos: Balanceamento de Carga e Alta Disponibilidade
+  - Operadores de Atribuição e Precedência
+  - Operadores Unários e Cast
+  - Introdução à Depuração de Código
+  - Funcionamento Básico do Debug e Breakpoints
+  - Execução Passo a Passo e Controles
+  - Navegação entre Métodos
+  - Tipos Especiais de Breakpoints
+  - Encerramento e Próximos Passos
+
+## [20260803_002_Fundamentos de Desenvolvimento com Java.md](./20260803_002_Fundamentos de Desenvolvimento com Java.md)
+- Interatividade e Controle de Fluxo em Java
+  - Introdução e Prática de Programação
+  - O Panorama do Desenvolvimento
+  - Estruturas de Controle: Roteadores, Turbinas e Disjuntores
+  - A Estrutura de Seleção If e Else
+  - Regras de Alinhamento e Else If
+  - Estilo de Codificação e Uso de Chaves
+  - A Estrutura de Seleção Switch
+  - A Lógica de Programação e a Simplificação de Dados
+  - O Uso do Break e o Agrupamento de Cases
+  - Comparativo entre if-else if e switch
+  - A Importância da Validação de Dados
+  - Introdução às Expressões Regulares
+  - Validações Básicas e a Metáfora do Tigre na Jaula
+  - Criando o Primeiro Teste de Validação
+  - Validando Entradas de Texto e Números
+  - Fluxo de Execução e a Importância dos Testes
+  - Segundo Teste e Versionamento de Software
+  - Terceiro Teste e Validação Múltipla
+  - Organização e Legibilidade do Código
+  - A Importância da Lógica de Negócio
+  - Execução e Testes Práticos
+  - Construção do Conhecimento
+  - Cuidados com a Recursividade
+  - Sintaxe de Clausuras no Switch
+  - Considerações Finais e Prática
+
+## [20260805_002_Fundamentos de Desenvolvimento com Java.md](./20260805_002_Fundamentos de Desenvolvimento com Java.md)
+- Estruturas de Controle de Iteração em Java
+  - Introdução aos Loops e a Estrutura While
+  - A Estrutura Do-While e o Planejamento de Código
+  - Receita de Bolo para Estruturas Condicionais
+  - A Estrutura For
+  - Sintaxes Alternativas e Exemplos Práticos
+  - Estruturas de Repetição e o Uso de Chaves
+  - Escolhendo o Laço de Repetição Adequado
+  - Instruções de Controle: Break e Continue
+  - Break Rotulado em Laços Aninhados
+  - Prática de Algoritmo: Validação e Regras de Negócio
+  - Interpretação de Texto e Operadores Lógicos
+  - Finalizando a lógica de validação
+  - O antipadrão while true
+  - Validação de entrada de dados e Expressões Regulares
+  - Conversão de tipos e cálculo do IMC
+  - Estruturas condicionais para as faixas do IMC
+  - Tratamento de caracteres e formatação de números
+  - Lógica de probabilidade e o algoritmo do bolão da Mega-Sena
+  - Validação da Quantidade de Números
+  - Lógica do Loop Principal e Geração Aleatória
+  - Verificação de Repetição e Formatação do Resultado
+  - Considerações Finais e Encerramento
+
+## [20260810_002_Fundamentos de Desenvolvimento com Java.md](./20260810_002_Fundamentos de Desenvolvimento com Java.md)
+- Introdução à Sintaxe Java e Estruturas de Controle
+  - O Plano de Ensino e a Prática de Programação
+  - Estratégia de Ensino das Estruturas de Controle
+  - Exemplo Prático de Entrada e Operações Simples com Scanner
+  - Construindo o Código e Validando Entradas
+  - Métodos de Validação e Expressões Regulares
+  - Conversão de Tipos e Operações Matemáticas
+  - Validação de Dados e Boas Práticas de Programação
+  - Verificação de Condição e Validação de Idade
+  - Estrutura Switch e Criação de Menus
+  - Otimização de Laços e Implementação do Switch
+  - Contagem com For e Manipulação de Strings
+  - Proteção Contra Valores Nulos
+  - Estrutura do Laço For e Testes Práticos
+  - Interrupção Antecipada com Break
+  - Pulando Iterações com Continue
+  - Organização do Código e Encapsulamento
+  - Garantia de Execução Mínima com Do-While
+  - Manipulação de Caracteres e Inversão de String
+  - Modelo Mental para Criação de Métodos e Validação
+  - Lógica de Inversão de Strings
+  - Posicionamento de Validações e Early Return
+  - Criptografia e Operações com Caracteres
+  - Execução do Algoritmo de Criptografia
+  - Encerramento e Próximos Passos
+
+## [20260812_002_Fundamentos de Desenvolvimento com Java.md](./20260812_002_Fundamentos de Desenvolvimento com Java.md)
+- Fundamentos da Sintaxe Java e Lógica de Programação
+  - Introdução e Importância dos Fundamentos
+  - Agenda da Aula
+  - Depuração e Tipos de Erros
+  - Introdução aos Arrays
+  - Sintaxe e Passos para Trabalhar com Arrays
+  - Limitações e Alternativas ao Array
+  - Inicialização de Arrays
+  - Integração do Array com o Laço For
+  - Prática: Sistema de Help Desk
+  - Exibição de Opções com JOptionPane
+  - Estrutura Switch e Documentação do Código
+  - Cálculo e Formatação do Percentual
+  - Depuração e Testes
+  - Prática: Questionário com Respostas Aleatórias
+  - Implementação do Loop e Sorteio de Perguntas
+  - Lógica de Geração Aleatória
+  - Exibição da Pergunta e Uso da Documentação
+  - Validação da Resposta e Testes
+  - Exercício: Fábrica de Doces e Distribuição Não Uniforme
+  - Validação de Dados e Conversão
+  - Cálculo de Divisão Inteira e Resto
+  - Próximos Passos e Exercícios Futuros
+
+## [20260817_002_Fundamentos de Desenvolvimento com Java.md](./20260817_002_Fundamentos de Desenvolvimento com Java.md)
+- Fundamentos de Java: Introdução à Orientação a Objetos
+  - A Prática da Programação e o Processo de Aprendizagem
+  - A Abordagem Didática da Aula
+  - A Razão da Programação Orientada a Objetos
+  - Dados e Comportamentos
+  - O Jogo de Imitação e a Analogia da Construção Civil
+  - Estrutura da Classe e Encapsulamento
+  - Campos, Características e Estado do Objeto
+  - Métodos e Comportamento
+  - Encapsulamento e Uso da Classe
+  - O Papel do Programador e a Instanciação
+  - Diferença entre Classe e Objeto
+  - Referências de Memória e Independência dos Objetos
+  - Armadilhas com Referências e o Operador Ponto
+  - Ciclo de Vida do Objeto e Garbage Collector
+  - Resumo dos Conceitos e Exercício Prático
+  - Criação do Menu e Interação com o Usuário
+  - Controle de Fluxo e Validação de Entrada
+  - Criação da Classe de Domínio Conta Corrente
+  - Métodos de Saque e Consulta de Saldo
+  - Integração entre Controle e Domínio
+  - Execução e Arquitetura de Classes
+  - Encerramento e Próximos Passos
+
+## [20260819_002_Fundamentos de Desenvolvimento com Java.md](./20260819_002_Fundamentos de Desenvolvimento com Java.md)
+- Fundamentos de Orientação a Objetos
+  - Introdução e Agenda da Aula
+  - Estrutura da Classe e Responsabilidade
+  - Propriedades e Métodos
+  - O Problema das Propriedades Públicas e o Encapsulamento
+  - Modelagem de Classes e Relacionamentos
+  - Exemplo Prático de Sistema de Compras
+  - Multiplicidade versus Cardinalidade
+  - Propriedades de Instância e Propriedades de Classe
+  - Propriedades de Instância e Propriedades de Classe
+  - Métodos e Encapsulamento
+  - Papéis do Desenvolvedor e Interface Pública
+  - Métodos de Instância e Métodos de Classe
+  - Sobrecarga e Assinatura de Método
+  - Extensibilidade e Sobrecarga
+  - O Operador new e a Criação de Objetos
+  - Construtor Default e Construtores Personalizados
+  - Regras Inquebráveis do Construtor
+  - Extensibilidade e Qualidade de Software
+  - O Uso do this e o Conceito de Shadowing
+  - Declaração e Instanciação de Objetos
+  - Identificação de Construtores e Métodos
+  - O Uso da Palavra Chave this
+  - Resumo dos Conceitos Fundamentais
+
+## [20260824_002_Fundamentos de Desenvolvimento com Java.md](./20260824_002_Fundamentos de Desenvolvimento com Java.md)
+- Aula de Fundamentos de Orientação a Objetos
+  - Introdução e Objetivos da Aula
+  - Comparação entre Paradigmas de Programação
+  - Conceitos Fundamentais de Arquitetura e Boas Práticas
+  - Prática com o Projeto do Caixa Eletrônico
+  - Refatoração e Inicialização do Caixa Eletrônico
+  - Organização em Pacotes e Arquitetura Básica
+  - Instanciação de Objetos e Encapsulamento
+  - Arquitetura e Relacionamento de Classes
+  - Modificadores de Acesso e Visibilidade
+  - Refatoração e Coesão de Métodos
+  - Organização Lógica e Nomenclatura
+  - Introdução ao Dispensador de Notas
+  - Implementação do Dispensador de Notas
+  - Construção da Classe e Lógica de Distribuição
+  - O Problema do Algoritmo Guloso e Backtracking
+  - Integração com o Caixa Eletrônico
+  - Testes e Próximos Passos
+
+## [20260829_002_Fundamentos de Desenvolvimento com Java.md](./20260829_002_Fundamentos de Desenvolvimento com Java.md)
+- Construção de Simulador e Conceitos de Orientação a Objetos
+  - Introdução e Contexto da Aula
+  - O Propósito da Simulação
+  - Transição para Orientação a Objetos
+  - Desafios e Algoritmo de Backtracking
+  - Separação de Responsabilidades e Antipadrões
+  - Estruturas de Repetição e a Nova Sintaxe do Switch
+  - Distribuição de Pacotes e Arquitetura
+  - A Importância da Distribuição em Pacotes e a Arquitetura Lógica
+  - O Dispensador de Notas e o Algoritmo Guloso
+  - A Solução com o Algoritmo de Backtracking
+  - A Importância dos Testes de Software nas Avaliações
+  - Transação Segura e Resiliência Arquitetural
+  - Benefícios da Arquitetura e Encapsulamento
+  - Aproximando o Protótipo da Realidade
+  - Segurança da Informação e Proteção de Dados Sensíveis
+  - Gerenciamento de Sessão do Usuário
+  - O Problema do Loop Infinito e Autômatos Finitos
+  - Orquestração e Separação de Responsabilidades
+  - Validações Múltiplas e Conceito de Transação
+  - Referência de Arquitetura e Engenharia de Software
+  - Revisão e Fixação do Laboratório
+  - Desafio de Implementação
+  - Encerramento da Aula
+
+## [20260831_002_Fundamentos de Desenvolvimento com Java.md](./20260831_002_Fundamentos de Desenvolvimento com Java.md)
+- Fundamentos de Java: Herança e Encapsulamento
+  - Introdução à Herança
+  - Validando a Herança com a Expressão É um
+  - A Sintaxe de Herança em Java e a Classe Object
+  - Encapsulamento e Modificadores de Visibilidade em Subclasses
+  - O Comportamento dos Construtores e a Instrução Super
+  - O Pré-requisito da Linguagem e a Hierarquia de Classes
+  - A Palavra Reservada Super e Construtores com Parâmetros
+  - Sobrescrita de Métodos e o Uso do Super
+  - Herança Múltipla e Interfaces
+  - Encapsulamento e a Escolha entre Private e Protected
+  - Sobrescrita do Método Sacar
+  - Testando o Comportamento da Conta e Limite
+  - Entendendo a Sobrescrita de Métodos
+  - A Palavra Reservada Final
+  - Prática: Sistema de Folha de Pagamento
+  - Implementando a Classe Funcionário
+  - Implementando a Classe Vendedor e o Princípio YAGNI
+  - Testando a Folha de Pagamento
+  - Revisão do Exercício e Sobrescrita de Métodos
+  - Próximos Passos e Encerramento
+
+## [20260902_002_Fundamentos de Desenvolvimento com Java.md](./20260902_002_Fundamentos de Desenvolvimento com Java.md)
+- Etapa Sete Encapsulamento Herança e Polimorfismo
+  - Introdução ao Polimorfismo
+  - O Conceito de Decisão Tardia
+  - Os Dois Pilares do Polimorfismo
+  - Exemplo Prático de Polimorfismo
+  - Regras de Referência e Tipagem
+  - Tempo de Compilação e Tempo de Execução
+  - Polimorfismo e Coleções Heterogêneas
+  - Generalização de Métodos e Reaproveitamento de Código
+  - O Operador instanceof e o Cast de Objetos
+  - Modelagem e Classes Conceituais
+  - A Importância da Cooperação na Engenharia de Software
+  - A Motivação para as Classes Abstratas
+  - Teoria e Sintaxe de Classes e Métodos Abstratos
+  - O Propósito Prático: Forçando o Polimorfismo
+  - Refatorando o Sistema de Folha de Pagamento
+  - Implementando o Método Abstrato na Prática
+  - A Classe Horista e as Regras de Negócio
+  - Executando o Polimorfismo no Sistema
+  - Execução e Escalabilidade do Polimorfismo
+  - O Verdadeiro Propósito das Classes Abstratas
+  - Conclusão da Modelagem e Vantagens da Orientação a Objetos
+
+## [20260909_002_Fundamentos de Desenvolvimento com Java.md](./20260909_002_Fundamentos de Desenvolvimento com Java.md)
+- Orientação a Objetos: Abstração e Interfaces
+  - Introdução e Revisão do Conteúdo
+  - A Complexidade do Novo Assunto
+  - Agenda da Aula
+  - Conceitos Avançados de Herança e a Herança Múltipla
+  - O Problema do Diamante
+  - Ambiguidade de Propriedade
+  - Os Caminhos Arquiteturais do Java
+  - O Conceito de Interface em Orientação a Objetos
+  - Classes Abstratas e UML
+  - A Interpretação Técnica das Classes Abstratas
+  - A Regra de Ouro da Abstração
+  - Introdução às Interfaces
+  - Sintaxe e Aplicação Prática de Interfaces
+  - A Obrigação da Implementação
+  - Múltiplas Interfaces e Propriedades
+  - Polimorfismo Através de Interfaces
+  - Evoluções da Linguagem e Novos Recursos
+  - Métodos Estáticos e o Modificador Final
+  - Resumo de Classes e Interfaces
+  - Prática de Padronização de Contratos e Polimorfismo
+  - Prática de Múltiplas Interfaces e Métodos Default
+  - Desacoplamento e Tempo de Execução
+  - Exemplo Prático com Banco de Dados
+  - Encerramento e Orientações Finais
+
+## [20260914_002_Fundamentos de Desenvolvimento com Java.md](./20260914_002_Fundamentos de Desenvolvimento com Java.md)
+- Aula de Java: Tratamento de Erros e Exceções
+  - Orientações sobre o Assessment
+  - Regras para a Reentrega
+  - Organização do Cronograma e Arrays
+  - Tratamento de Erros e Exceções no Contexto da Engenharia de Software
+  - Custo-Benefício e Controle de Falhas
+  - Condições Anormais e o Paradigma de Separação
+  - O Bloco Try
+  - O Bloco Catch e a Hierarquia de Exceções
+  - Boas Práticas no Tratamento de Exceções
+  - O Bloco Finally
+  - As Instruções Throw e Throws
+  - A Lógica de Exceções e a Palavra Chave Throws
+  - A Hierarquia de Classes de Exceção
+  - A Família Error
+  - A Família Exception
+  - A Pilha de Execução e o Efeito Dominó
+  - Boas Práticas no Tratamento de Exceções
+  - O Recurso Try With Resources
+  - Resiliência e Arquitetura de Software
+  - Diferença Prática Entre Exceções Checked e Unchecked
+  - Tratamento de Exceções com Try Catch
+  - Granularidade e Lógica de Negócio
+  - Criação de Exceções Personalizadas
+  - Paradigmas de Exceções e o Spring Framework
+
+## [20260916_002_Fundamentos de Desenvolvimento com Java.md](./20260916_002_Fundamentos de Desenvolvimento com Java.md)
+- Processamento de Arquivos em Java
+  - Organização da Etapa Nove
+  - Material de Estudo e Abordagem
+  - O Assessment e o Exercício Cinco
+  - Bibliotecas de Processamento de Arquivos
+  - Conceitos Básicos de Input e Output
+  - O Referencial de Entrada e Saída
+  - A Biblioteca Clássica Java I/O
+  - A Classe File e Metadados
+  - Exemplos Práticos de Código
+  - O Problema do Fechamento de Arquivos e Exceções
+  - Exemplo Prático com FileInputStream
+  - A Evolução para o Try-With-Resources
+  - Entendendo as Interfaces Closeable e AutoCloseable
+  - Limitações da Biblioteca java.io
+  - Limitações do Java I/O Clássico
+  - Trabalhando com FileReader e a Classe File
+  - Introdução ao NIO.2 e seus Pilares
+  - A Interface Path e a Classe Files na Prática
+  - Estrutura de Arquivos e Estratégias de Armazenamento
+  - Armazenamento em Nuvem e Redução de Custos
+  - Operações Práticas e a Classe FileSystem
+  - Comparação entre Java IO e Java NIO
+  - Pontos Chaves e Boas Práticas
+  - Encerramento e Próximos Passos
