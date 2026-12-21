@@ -55,7 +55,7 @@ export default defineConfig({
           collapsed: true,
           items: [
             {
-              slug: 'programacao-iniciantes',
+              slug: '01-programacao-iniciantes',
               label: 'Visão geral',
             },
             '01-programacao-iniciantes/01-pensamento-computacional',
