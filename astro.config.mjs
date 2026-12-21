@@ -46,7 +46,7 @@ export default defineConfig({
         // CulturaTEC
         {
           label: 'CulturaTEC',
-          link: '/inicio/',
+          link: '/00-inicio/',
         },
 
         // Programação para Iniciantes
@@ -58,10 +58,10 @@ export default defineConfig({
               slug: 'programacao-iniciantes',
               label: 'Visão geral',
             },
-            'programacao-iniciantes/pensamento-computacional',
-            'programacao-iniciantes/conceito-de-logica',
-            'programacao-iniciantes/algoritmos',
-            'programacao-iniciantes/programacao',
+            '01-programacao-iniciantes/01-pensamento-computacional',
+            '01-programacao-iniciantes/02-conceito-de-logica',
+            '01-programacao-iniciantes/03-algoritmos',
+            '01-programacao-iniciantes/04-programacao',
           ],
         },
         // Orientação a Objetos
