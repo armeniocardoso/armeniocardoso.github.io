@@ -55,13 +55,24 @@ export default defineConfig({
           collapsed: true,
           items: [
             {
-              slug: '01-programacao-iniciantes',
-              label: 'Visão geral',
+              label: "Introdução",
+              items: [
+                '01-programacao-iniciantes/01-introducao/01-pensamento-computacional',
+                '01-programacao-iniciantes/01-introducao/02-quatro-pilares',
+                '01-programacao-iniciantes/01-introducao/03-atividades-desplugadas',
+                '01-programacao-iniciantes/01-introducao/04-logica',
+                '01-programacao-iniciantes/01-introducao/05-dominio-negocio',
+                '01-programacao-iniciantes/01-introducao/06-tipos-de-linguagens',
+              ],
             },
-            '01-programacao-iniciantes/01-pensamento-computacional',
-            '01-programacao-iniciantes/02-conceito-de-logica',
-            '01-programacao-iniciantes/03-algoritmos',
-            '01-programacao-iniciantes/04-programacao',
+            {
+              label: "Python",
+              items: [
+                '01-programacao-iniciantes/02-python-basico/01-primeiros-passos',
+                '01-programacao-iniciantes/02-python-basico/02-operadores-aritmeticos',
+                '01-programacao-iniciantes/02-python-basico/03-funcoes',
+              ],
+            }
           ],
         },
         // Orientação a Objetos
