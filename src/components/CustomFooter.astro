@@ -1,0 +1,94 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+import type { Props } from '@astrojs/starlight/props';
+
+const currentYear = new Date().getFullYear();
+
+// Normaliza o caminho atual e a base do site (remove barra final para comparar com segurança)
+const normalize = (path: string) => path.replace(/\/+$/, '') || '/';
+const isHomePage =
+  normalize(Astro.url.pathname) === normalize(import.meta.env.BASE_URL) ||
+  Astro.locals.starlightRoute?.entry?.data?.template === 'splash';
+---
+
+<Default {...Astro.props} />
+
+{!isHomePage && (
+  <section class="comments-section" id="giscus-container">
+    <!-- O script do Giscus será injetado aqui -->
+  </section>
+)}
+
+<footer class="copyright-notice">
+  <p>© {currentYear} Armênio T. S. Cardoso. Todos os direitos reservados.</p>
+  <p>Este conteúdo destina-se exclusivamente ao <strong>aprendizado e estudo pessoal</strong>.</p>
+  <p>É proibida a cópia, reprodução ou distribuição para fins comerciais sem autorização prévia.</p>
+</footer>
+
+{!isHomePage && (
+  <script is:inline>
+    function getGiscusTheme() {
+      const theme = document.documentElement.dataset.theme;
+      return theme === 'light' ? 'light' : 'dark';
+    }
+
+    function loadGiscus() {
+      const container = document.getElementById('giscus-container');
+      if (!container || container.querySelector('script')) return;
+
+      const script = document.createElement('script');
+      script.src = 'https://giscus.app/client.js';
+      script.setAttribute('data-repo', 'SEU_USUARIO/SEU_REPOSITORIO');
+      script.setAttribute('data-repo-id', 'SEU_REPO_ID');
+      script.setAttribute('data-category', 'General');
+      script.setAttribute('data-category-id', 'SEU_CATEGORY_ID');
+      script.setAttribute('data-mapping', 'pathname');
+      script.setAttribute('data-strict', '0');
+      script.setAttribute('data-reactions-enabled', '1');
+      script.setAttribute('data-emit-metadata', '0');
+      script.setAttribute('data-input-position', 'bottom');
+      script.setAttribute('data-theme', getGiscusTheme());
+      script.setAttribute('data-lang', 'pt');
+      script.crossOrigin = 'anonymous';
+      script.async = true;
+
+      container.appendChild(script);
+    }
+
+    function setGiscusTheme(theme) {
+      const iframe = document.querySelector('iframe.giscus-frame');
+      if (!iframe) return;
+      iframe.contentWindow.postMessage(
+        { giscus: { setConfig: { theme } } },
+        'https://giscus.app'
+      );
+    }
+
+    loadGiscus();
+
+    const observer = new MutationObserver(() => {
+      setGiscusTheme(getGiscusTheme());
+    });
+
+    observer.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ['data-theme'],
+    });
+  </script>
+)}
+
+<style>
+  .comments-section {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--sl-color-hairline);
+  }
+  .copyright-notice {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--sl-color-hairline);
+    font-size: var(--sl-text-xs);
+    color: var(--sl-color-gray-3);
+    text-align: center;
+  }
+</style>

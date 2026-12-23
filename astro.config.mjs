@@ -12,7 +12,9 @@ export default defineConfig({
       title: 'CulturaTEC',
       description:
         'Tutoriais práticos de Engenharia de Software orientados a projetos.',
-
+      components: {
+        Footer: './src/components/CustomFooter.astro',
+      },
       favicon: '/favicon.ico',
 
       locales: {
@@ -89,7 +91,7 @@ export default defineConfig({
                 '01-programacao-iniciantes/04-java-basico/01-primeiros-passos',
                 '01-programacao-iniciantes/04-java-basico/02-ambiente-desenvolvimento',
               ],
-            },            
+            },
           ],
         },
         // Orientação a Objetos
