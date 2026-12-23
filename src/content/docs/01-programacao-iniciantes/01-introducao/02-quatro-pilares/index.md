@@ -7,6 +7,8 @@ Muitas pessoas acreditam que a lógica utilizada na criação de softwares é um
 
 O pensamento computacional é executado por pessoas e se sustenta em quatro pilares fundamentais: **Decomposição, Reconhecimento de Padrões, Abstração e Algoritmos**.
 
+![](./images/image_mxzfx7ul_o4da.webp)
+
 Seja você um programador, um advogado lidando com múltiplos processos ou alguém organizando a rotina de casa, essas ferramentas já fazem parte da sua vida intuitivamente.
 
 Neste artigo, vamos detalhar cada um desses pilares, demonstrando como essas técnicas da programação podem ser aplicadas de forma consciente e estratégica em tarefas cotidianas.
@@ -22,6 +24,8 @@ Na programação, um sistema nunca é construído de uma só vez: ele é quebrad
 >
 > Imagine precisar multiplicar 17x8 de cabeça quebrando a conta em (10x8) + (7x8), ilustrando a decomposição. Em vez de tentar visualizar a conta armada, você resolve um problema maior dividindo-o em etapas mentais simples, somando os resultados no final (80 + 56 = 136).
 
+![](./images/image_mxzfxwln_z5hk.webp)
+
 ## Reconhecimento de Padrões: A Força da Experiência
 
 O segundo pilar é o **Reconhecimento de Padrões**, uma habilidade diretamente ligada às suas experiências acumuladas. Consiste na identificação de similaridades ou características recorrentes para resolver problemas de forma eficiente. Se você já passou por uma situação antes, saberá como agir ao encontrar no novo cenário um padrão relacionado a algo já solucionado no passado.
@@ -32,6 +36,8 @@ Um exemplo clássico é prever que vai chover observando a direção do vento e 
 
 Ao decidir comprar um colchão à vista para evitar o padrão de dor de cabeça de ficar preso a parcelas longas no cartão de crédito, você resgata experiências anteriores. Isso é usar a vivência para reconhecer padrões negativos e otimizar a tomada de decisão financeira.
 
+![](./images/image_mxzfygeo_wudq.webp)
+
 ## Abstração: O Filtro da Complexidade
 
 A terceira ferramenta é a **Abstração**: é o processo de separação de detalhes para tratar a complexidade dos problemas. A abstração atua como um filtro que exercitamos para remover tudo aquilo que não interessa, retendo apenas os dados estritamente úteis para a resolução do problema em um contexto específico.
@@ -41,6 +47,8 @@ Pense em uma ficha de cadastro de alunos: cor do cabelo e peso são irrelevantes
 Além de filtrar dados, a abstração também compreende ações realizadas sempre de uma mesma maneira, formando uma estrutura base onde apenas os detalhes variam.
 
 Ao planejar uma viagem usando uma estrutura lógica padrão, abstraindo apenas o destino específico, você cria um modelo de roteiro (comprar passagens, reservar hospedagem, arrumar malas). A partir dessa espinha dorsal, você insere as especificidades (se é praia ou montanha), mantendo a mesma lógica de planejamento.
+
+![](./images/image_mxzfyz83_bqfz.webp)
 
 ## Algoritmo: O Passo a Passo Lógico
 
@@ -53,6 +61,8 @@ Imagine fazer uma reforma em casa com os moradores dentro, exigindo a lógica de
 Pense em um motorista de aplicativo criando uma estratégia de onde estacionar para não gastar gasolina rodando à toa. Ele se posiciona em bairros e horários estratégicos, definindo uma sequência de passos lógicos para maximizar o lucro e minimizar o custo operacional.
 
 Para projetar o futuro financeiro, você faz o cálculo de rendimento de investimentos separando os dados em entrada, processamento (fórmulas) e saída. Primeiro, organiza a entrada (valor inicial, taxa, tempo), depois o processamento (fórmulas de juros compostos) e por fim a saída (montante final). Essa estrutura acompanha desde tarefas simples até sistemas empresariais complexos.
+
+![](./images/image_mxzfze46_m9jn.webp)
 
 ## Conclusão
 
