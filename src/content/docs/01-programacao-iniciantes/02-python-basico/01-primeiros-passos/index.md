@@ -11,9 +11,9 @@ Neste artigo, exploraremos os alicerces do Python. Iniciaremos desmistificando a
 
 A primeira decisão prática na programação é onde escrever o código. Entre inúmeros editores e ambientes de desenvolvimento integrados (IDE - Integrated Development Environment), a simplicidade é um requisito fundamental para iniciantes.
 
-Uma das ferramentas mais recomendadas é o **Thonny**. Trata-se de um editor Python extremamente simples, leve e fácil de instalar. Ele possui uma área principal para a escrita do script e um terminal inferior onde os resultados são exibidos imediatamente após clicar no botão "play". Essa resposta visual rápida é essencial para o aprendizado.
+Uma das ferramentas mais recomendadas é o **[Thonny](https://thonny.org/)**. Trata-se de um editor Python extremamente simples, leve e fácil de instalar. Ele possui uma área principal para a escrita do script e um terminal inferior onde os resultados são exibidos imediatamente após clicar no botão "play". Essa resposta visual rápida é essencial para o aprendizado.
 
-Se você busca flexibilidade, o **Google Colaboratory** (ou **Colab**) é uma alternativa revolucionária. Integrado ao seu Google Drive, ele opera inteiramente na nuvem.
+Se você busca flexibilidade, o **[Google Colaboratory](https://colab.research.google.com/)** (ou **Colab**) é uma alternativa revolucionária. Integrado ao seu Google Drive, ele opera inteiramente na nuvem.
 
 A grande vantagem do Google Colab é não precisar de instalações locais. Você pode programar até pelo celular — seja no ônibus, na barca Rio-Niterói ou durante um voo. A ferramenta permite mesclar blocos de código executável com texto no mesmo documento. Se tiver dúvidas, basta gerar um link de compartilhamento e enviar para um colega ou professor, que poderá comentar diretamente no arquivo.
 

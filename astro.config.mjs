@@ -63,6 +63,7 @@ export default defineConfig({
                 '01-programacao-iniciantes/01-introducao/04-logica',
                 '01-programacao-iniciantes/01-introducao/05-dominio-negocio',
                 '01-programacao-iniciantes/01-introducao/06-tipos-de-linguagens',
+                '01-programacao-iniciantes/01-introducao/07-indo-alem',
               ],
             },
             {
@@ -77,12 +78,16 @@ export default defineConfig({
               label: "Javascript",
               items: [
                 '01-programacao-iniciantes/03-js-basico/01-primeiros-passos',
+                '01-programacao-iniciantes/03-js-basico/02-ambiente-desenvolvimento',
+                '01-programacao-iniciantes/03-js-basico/03-entrada-processamento-saida',
+                '01-programacao-iniciantes/03-js-basico/04-indentacao',
               ],
             },
             {
               label: "Java",
               items: [
                 '01-programacao-iniciantes/04-java-basico/01-primeiros-passos',
+                '01-programacao-iniciantes/04-java-basico/02-ambiente-desenvolvimento',
               ],
             },            
           ],
