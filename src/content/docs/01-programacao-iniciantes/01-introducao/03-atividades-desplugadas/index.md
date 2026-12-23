@@ -1,6 +1,6 @@
 ---
-title: "Como Treinar Lógica de Programação: Das Atividades Desplugadas ao Python"
-description: "Descubra como desenvolver o raciocínio lógico sem computadores e entenda por que o Python é a linguagem ideal para aplicar o pensamento computacional na prática."
+title: "Como Treinar Lógica de Programação: Das Atividades Desplugadas à Linguagem de Programação"
+description: Descubra como desenvolver o raciocínio lógico sem computadores e entenda como aplicar o pensamento computacional na prática.
 ---
 
 O primeiro passo para aprender a programar não é sentar diante de uma tela e digitar linhas de código. A essência da Engenharia de Software não reside na sintaxe de uma linguagem, mas na forma como estruturamos nosso pensamento. O desenvolvimento do raciocínio lógico começa muito antes de ligarmos o computador, iniciando-se na capacidade de quebrar desafios complexos em partes menores e identificar padrões.

@@ -72,7 +72,19 @@ export default defineConfig({
                 '01-programacao-iniciantes/02-python-basico/02-operadores-aritmeticos',
                 '01-programacao-iniciantes/02-python-basico/03-funcoes',
               ],
-            }
+            },
+            {
+              label: "Javascript",
+              items: [
+                '01-programacao-iniciantes/03-js-basico/01-primeiros-passos',
+              ],
+            },
+            {
+              label: "Java",
+              items: [
+                '01-programacao-iniciantes/04-java-basico/01-primeiros-passos',
+              ],
+            },            
           ],
         },
         // Orientação a Objetos
@@ -103,7 +115,7 @@ export default defineConfig({
               label: 'Fundamentos',
               collapsed: true,
               items: [
-                'engenharia-de-software/fundamentos/introducao-engenharia-software',                
+                'engenharia-de-software/fundamentos/introducao-engenharia-software',
                 'engenharia-de-software/fundamentos/processos-de-desenvolvimento-de-software',
                 'engenharia-de-software/fundamentos/introducao-rup',
                 'engenharia-de-software/fundamentos/introducao-requisitos',
