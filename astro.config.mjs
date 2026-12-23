@@ -74,6 +74,7 @@ export default defineConfig({
                 '01-programacao-iniciantes/02-python-basico/01-primeiros-passos',
                 '01-programacao-iniciantes/02-python-basico/02-operadores-aritmeticos',
                 '01-programacao-iniciantes/02-python-basico/03-funcoes',
+                '01-programacao-iniciantes/02-python-basico/04-bibliotecas-datas',
               ],
             },
             {
@@ -90,6 +91,7 @@ export default defineConfig({
               items: [
                 '01-programacao-iniciantes/04-java-basico/01-primeiros-passos',
                 '01-programacao-iniciantes/04-java-basico/02-ambiente-desenvolvimento',
+                '01-programacao-iniciantes/04-java-basico/03-hello-world',
               ],
             },
           ],
