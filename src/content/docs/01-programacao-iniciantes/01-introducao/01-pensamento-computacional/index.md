@@ -71,12 +71,8 @@ A capacidade de **trabalhar em cooperação** também é absolutamente essencial
 ## Conclusão
 O pensamento computacional é muito mais do que a habilidade de digitar códigos; é uma reestruturação profunda na forma como enxergamos e resolvemos problemas. Ao desenvolvermos a capacidade de formular questões com clareza, abstrair detalhes irrelevantes, tolerar ambiguidades e persistir diante da complexidade, nos tornamos engenheiros de software melhores e profissionais preparados para os desafios de qualquer área. É uma habilidade humana, colaborativa e indispensável para o futuro.
 
-## Referências Bibliográficas
-- Wing, Jeanette M. *Computational Thinking* (2006, Communications of the ACM). Artigo seminal que popularizou o termo, defendendo que o pensamento computacional é uma habilidade analítica fundamental para todas as pessoas, não apenas para cientistas da computação.
 
-- Yadav, Aman et al. *Computational Thinking for All: Pedagogical Approaches to Embedding 21st Century Problem Solving in K-12 Classrooms* (2016, TechTrends). Explora a aplicação pedagógica do tema, focando na atividade mental de abstrair problemas e formular soluções no ambiente educacional.
 
-- Denning, Peter J. & Tedre, Matti. *Computational Thinking* (2019, MIT Press). Aprofunda a visão do pensamento computacional como uma disciplina científica, abordando a conversão de entradas em saídas e a busca por algoritmos na resolução de problemas complexos.
 ## Compartilhe Sua Visão nos Comentários
 
 

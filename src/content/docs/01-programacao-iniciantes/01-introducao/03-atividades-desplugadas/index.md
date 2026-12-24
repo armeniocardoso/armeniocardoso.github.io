@@ -30,7 +30,7 @@ Vejamos como isso se aplica no dia a dia:
 3. Na atividade desplugada, após fazer as compras de supermercado, separe os produtos em categorias e crie subgrupos, como material de limpeza e perecíveis. Ao analisar as características em comum desses produtos para categorizá-los, trabalha-se intensamente o **Reconhecimento de Padrões**.
 
 4. Analisando os sintomas relatados por órgãos de saúde, como tosse seca, cansaço, febre e dor de garganta, temos elementos que fazem parte de uma determinada doença. Com base no **Reconhecimento de Padrões**, podemos diferenciar se uma pessoa está gripada ou com resfriado, avaliando as várias gradações de possibilidades. Melhor mesmo é que um médico, com mais estudo e experiência, possa dar um diagnóstico.
-![](./images/slide-005.webp)
+   ![](./images/slide-005.webp)
 
 ## Pensamento Computacional vs. Inteligência Artificial
 
@@ -65,8 +65,10 @@ A questão central não é saber a sintaxe ou ser exposto a horas de digitação
 
 O desenvolvimento de um bom profissional de software começa na mente, muito antes do primeiro contato com o teclado. Ao praticarmos o **Pensamento Computacional** por meio de atividades desplugadas, fortalecemos a decomposição, a abstração e o reconhecimento de padrões em nosso cotidiano. Compreender que o raciocínio humano é crítico, diferentemente do processamento massivo de um "moedor de dados" da Inteligência Artificial, nos dá a perspectiva correta sobre a resolução de problemas. Quando chega a hora de programar, Python, Javascript ou Java se apresentam como ferramentas perfeitas, unindo simplicidade à robustez necessária para transformar a lógica pura em código estruturado e eficiente.
 
+## Compartilhe Sua Visão nos Comentários
+
+> 🌟 ensando nas atividades do seu dia a dia, qual tarefa rotineira você acredita que exige mais "Pensamento Computacional" sem que você perceba? Compartilhe sua visão nos comentários.
 
 
-## Participe da Discussão!
 
-Pensando nas atividades do seu dia a dia, qual tarefa rotineira você acredita que exige mais "Pensamento Computacional" sem que você perceba? Compartilhe sua visão nos comentários.
+

@@ -68,6 +68,7 @@ public class Teste {
 
 
 
+
 Para tornar o projeto interativo, comente a linha do `System.out.println` com `//`. O compilador a ignorará.
 
 Para ler dados do teclado, usaremos a classe `Scanner`. Digite `Scanner` no `main` e pressione `Ctrl + Barra de Espaço`. A IDE completará a palavra e adicionará a importação (`import java.util.Scanner;`) no topo. Toda vez que você precisar da "ajuda" da IDE, basta pressionar `Ctrl + Barra de Espaço` que algo vai acontecer no contexto que você estiver. No caso do `Scanner` era para autocompletar com o código e o `import java.util.Scanner;` no topo.
