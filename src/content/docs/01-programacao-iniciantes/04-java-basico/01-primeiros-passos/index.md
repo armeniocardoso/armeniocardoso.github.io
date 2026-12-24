@@ -27,7 +27,7 @@ Em mais de trinta anos Java evoluiu para um ecossistema vasto. Após a aquisiç�
 
 Para estudo e aplicação corporativa, o **Java 21** (versão LTS - *Long Term Support*) é o equilíbrio ideal. Versões antigas estão obsoletas para novos projetos, e as mais recentes carecem de adoção massiva. O Java 21 une a estabilidade do núcleo às inovações das bordas (**Java 25 LTS** já precisa ser considerado em novos projetos e decisões de atualização).
 
-![](./images/image_my09avhp_cej8.png)
+![](./images/slide-002.webp)
 
 ## O Paradigma Orientado a Objetos e a Modularização
 
@@ -49,12 +49,6 @@ Além da orientação a objetos, o Java foi projetado para resolver dois desafio
 Como o Projeto Oak visava decodificadores de TV de diversos fabricantes, o código precisava rodar em qualquer hardware. Nasceu o conceito de **portabilidade** e o lema *"Write Once, Run Anywhere"*. O código Java é compilado para um formato intermediário (Bytecode), interpretado pela Máquina Virtual Java (JVM), permitindo execução em Windows, Linux, macOS ou nuvem sem reescrita.
 
 A segurança é garantida por um mecanismo de isolamento de execução e gerenciamento estrito de memória.
-
-> ### 💡 O Parquinho Infantil (Sandbox)
->
-> O conceito de segurança do Java é frequentemente explicado através da ideia de **Sandbox** (caixa de areia): uma alusão a um parquinho infantil com um ambiente cercado e protegido, onde as crianças brincam com segurança sob supervisão de adultos, sem correrem para a rua.
->
-> Na programação Java, o Sandbox significa que seu código é executado em um ambiente fechado e controlado (a JVM). Esse ambiente impede que o programa interfira maliciosamente no sistema operacional, proíbe alocação indevida de memória, evita perda de ponteiros (comum em C/C++) e mitiga falhas catastróficas que causariam travamento da máquina.
 
 Apesar de corrigir falhas de segurança de seus antecessores, o Java carrega o DNA do C e C++. A linguagem herdou a sintaxe clássica e os operadores lógicos introduzidos por Dennis Ritchie, facilitando a curva de aprendizado.
 

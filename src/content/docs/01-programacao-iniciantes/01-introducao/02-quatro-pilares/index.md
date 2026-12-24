@@ -7,7 +7,7 @@ Muitas pessoas acreditam que a lógica utilizada na criação de softwares é um
 
 O pensamento computacional é executado por pessoas e se sustenta em quatro pilares fundamentais: **Decomposição, Reconhecimento de Padrões, Abstração e Algoritmos**.
 
-![](./images/image_mxzfx7ul_o4da.webp)
+![](./images/slide-003.webp)
 
 Seja você um programador, um advogado lidando com múltiplos processos ou alguém organizando a rotina de casa, essas ferramentas já fazem parte da sua vida intuitivamente.
 
@@ -24,7 +24,7 @@ Na programação, um sistema nunca é construído de uma só vez: ele é quebrad
 >
 > Imagine precisar multiplicar 17x8 de cabeça quebrando a conta em (10x8) + (7x8), ilustrando a decomposição. Em vez de tentar visualizar a conta armada, você resolve um problema maior dividindo-o em etapas mentais simples, somando os resultados no final (80 + 56 = 136).
 
-![](./images/image_mxzfxwln_z5hk.webp)
+![](./images/slide-004.webp)
 
 ## Reconhecimento de Padrões: A Força da Experiência
 
@@ -36,7 +36,7 @@ Um exemplo clássico é prever que vai chover observando a direção do vento e 
 
 Ao decidir comprar um colchão à vista para evitar o padrão de dor de cabeça de ficar preso a parcelas longas no cartão de crédito, você resgata experiências anteriores. Isso é usar a vivência para reconhecer padrões negativos e otimizar a tomada de decisão financeira.
 
-![](./images/image_mxzfygeo_wudq.webp)
+![](./images/slide-005.webp)
 
 ## Abstração: O Filtro da Complexidade
 
@@ -48,7 +48,7 @@ Além de filtrar dados, a abstração também compreende ações realizadas semp
 
 Ao planejar uma viagem usando uma estrutura lógica padrão, abstraindo apenas o destino específico, você cria um modelo de roteiro (comprar passagens, reservar hospedagem, arrumar malas). A partir dessa espinha dorsal, você insere as especificidades (se é praia ou montanha), mantendo a mesma lógica de planejamento.
 
-![](./images/image_mxzfyz83_bqfz.webp)
+![](./images/slide-006.webp)
 
 ## Algoritmo: O Passo a Passo Lógico
 
@@ -62,7 +62,7 @@ Pense em um motorista de aplicativo criando uma estratégia de onde estacionar p
 
 Para projetar o futuro financeiro, você faz o cálculo de rendimento de investimentos separando os dados em entrada, processamento (fórmulas) e saída. Primeiro, organiza a entrada (valor inicial, taxa, tempo), depois o processamento (fórmulas de juros compostos) e por fim a saída (montante final). Essa estrutura acompanha desde tarefas simples até sistemas empresariais complexos.
 
-![](./images/image_mxzfze46_m9jn.webp)
+![](./images/slide-007.webp)
 
 ## Conclusão
 

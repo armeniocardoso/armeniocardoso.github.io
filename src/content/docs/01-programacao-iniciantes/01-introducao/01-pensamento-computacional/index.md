@@ -8,7 +8,7 @@ Na década de 1990, o ensino de programação era puramente instrucional e intui
 
 Cientistas mapearam as técnicas exatas que bons programadores usam para resolver problemas complexos. A conclusão foi um marco: a programação não é restrita a "mentes geniais" isoladas. É perfeitamente possível extrair essas técnicas e ensinar qualquer pessoa a programar. Essa revolução educacional mudou o cenário, permitindo que o aprendizado inicie diretamente pelas técnicas fundamentais de raciocínio. Mas o que é, afinal, o **Pensamento Computacional** e como ele transforma nossa abordagem diante dos desafios?
 
-![](./images/image_mxzfqkox_w9cp.webp)
+![](./images/slide-002.webp)
 
 ## O Conceito de Pensamento Computacional: Uma Habilidade Humana
 Para entender este conceito, esqueça as máquinas. O **Pensamento Computacional** é em sua essência, um conjunto de técnicas da Ciência da Computação aplicadas à resolução de problemas em qualquer área do conhecimento, não apenas em software.
@@ -23,7 +23,7 @@ Especialistas defendem que essa habilidade deveria ser ensinada nas escolas com 
 >
 > Um dentista, ao planejar uma estratégia minuciosa para tratar um paciente, também pode utilizá-lo para mapear as etapas do procedimento e prever cenários. Há uma gama de possibilidades que transcendem o universo da tecnologia.
 
-![](./images/image_mxzfsuxv_i2cq.webp)
+![](./images/slide-004.webp)
 
 ## Definições e Pesquisas: O Que Dizem os Cientistas
 O Pensamento Computacional baseia-se no poder e nos limites dos processos computacionais, sejam eles executados por humanos ou máquinas. Esses métodos nos dão a coragem necessária para projetar sistemas e resolver problemas que não enfrentaríamos sozinhos. A técnica analisa criticamente o que humanos e computadores fazem de melhor, focando na questão central do que é computável.
@@ -41,7 +41,7 @@ O processo começa, invariavelmente, pela formulação de problemas — uma etap
 
 Aqui entra um conceito vital: a **abstração**. Trata-se da habilidade de remover o que não interessa e focar exclusivamente no que é relevante para a solução. Essa análise separa o que é útil daquilo que é apenas ruído e que deve ser sumariamente descartado para não atrapalhar o raciocínio.
 
-![](./images/image_mxzftqkz_bfkw.webp)
+![](./images/slide-006.webp)
 
 Outras características essenciais incluem:
 - A representação de dados por meio de modelos e simulações.
@@ -66,7 +66,7 @@ Outra qualidade fundamental é a **persistência**. Muitas pessoas desistem da t
 
 A capacidade de **trabalhar em cooperação** também é absolutamente essencial. Formar grupos de estudo, debater soluções e conversar sobre os desafios acelera o aprendizado. Esse conjunto de atitudes — confiança, persistência, tolerância à ambiguidade e cooperação — reflete com precisão o dia a dia do programador profissional e a realidade da fabricação de software em alto nível.
 
-![](./images/image_mxzfv7ih_hbmc.webp)
+![](./images/slide-008.webp)
 
 ## Conclusão
 O pensamento computacional é muito mais do que a habilidade de digitar códigos; é uma reestruturação profunda na forma como enxergamos e resolvemos problemas. Ao desenvolvermos a capacidade de formular questões com clareza, abstrair detalhes irrelevantes, tolerar ambiguidades e persistir diante da complexidade, nos tornamos engenheiros de software melhores e profissionais preparados para os desafios de qualquer área. É uma habilidade humana, colaborativa e indispensável para o futuro.

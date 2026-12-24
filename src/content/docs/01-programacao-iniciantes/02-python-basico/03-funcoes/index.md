@@ -76,7 +76,7 @@ def quadrado(numero):
 
 # A função quadrado produz um retorno e portanto pode ser usada como resultado de uma atribuição
 numero = float(input("Informe um número: "))
-quadrado = quadrado(n)
+quadrado = quadrado(numero)
 print(f"O quadrado de {numero} é {quadrado}")
 ```
 Note que, após os dois pontos, a linha seguinte possui um recuo à direita. Essa **endentação** é obrigatória em Python. Ela indica à linguagem que aquele bloco pertence à função. Se o cursor voltar para a margem esquerda, o código não faz mais parte dela.

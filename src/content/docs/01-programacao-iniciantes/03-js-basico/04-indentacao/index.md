@@ -2,9 +2,6 @@
 title: "Legibilidade de Código em JavaScript: Indentação, Chaves e Sintaxe"
 description: "Aprenda os fundamentos da escrita de código limpo em JavaScript. Entenda a importância da indentação, blocos de instrução e a sintaxe básica para manutenção."
 ---
-
-
-
 Quando damos nossos primeiros passos na programação, é comum acreditarmos que o principal objetivo de um algoritmo é fazer a máquina compreendê-lo e executá-lo. No entanto, à medida que avançamos na Engenharia de Software, compreendemos uma premissa fundamental: muito do código produzido é para outras pessoas lerem. A legibilidade é um pilar essencial do desenvolvimento, mas um ponto onde muitos iniciantes fazem confusão.
 
 Para garantir a longevidade de um projeto, precisamos de códigos fáceis de ler. Existe uma prática prejudicial onde o desenvolvedor, tentando demonstrar genialidade, escreve de maneira excessivamente complexa, impedindo que outros o entendam. Essa postura não se sustenta. Escrever código ilegível para demonstrar conhecimento é criar uma ilha em torno de si mesmo, isolando-se do trabalho em equipe.
@@ -80,10 +77,9 @@ O uso das chaves carrega uma bagagem histórica fascinante.
 
 Para finalizar, precisamos falar sobre o ponto e vírgula no JavaScript. No desenvolvimento web moderno, ele atua de forma quase decorativa. Se você omiti-lo, o código geralmente funcionará perfeitamente. Isso acontece porque os interpretadores modernos utilizam a inserção automática de ponto e vírgula, tornando a sintaxe tolerante a esquecimentos.
 
-
 Por que, então, recomendamos o uso contínuo do ponto e vírgula?
 
-Porque a ideia não é aprender JavaScript de forma superficial, mas dominar a linguagem para qualquer ambiente. Mais tarde, você usará JavaScript no back-end (com Node.js) e em compilações mais estritas, onde a ausência do ponto e vírgula pode gerar comportamentos inesperados ou erros difíceis de rastrear.
+Porque você usará JavaScript em compilações mais estritas, onde a ausência do ponto e vírgula pode gerar comportamentos inesperados ou erros difíceis de rastrear.
 
 O objetivo é ensinar a sintaxe que garante sucesso sempre, evitando problemas de compilação no futuro. Mesmo que pareça decorativo no navegador, desenvolva o hábito profissional de adicioná-lo após cada comando. Ele funciona como um aviso claro de que aquela instrução específica foi encerrada.
 
