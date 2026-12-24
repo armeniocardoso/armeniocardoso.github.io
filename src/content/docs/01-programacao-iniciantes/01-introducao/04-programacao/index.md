@@ -21,7 +21,7 @@ Um programa de computador é um conjunto de instruções que descreve uma tarefa
 
 O ciclo básico de desenvolvimento funciona da seguinte maneira: o programador abre um editor de texto especial voltado para programação, escreve o código, esse código passa por um processo de tradução para a linguagem de máquina e finalmente, o computador o executa.
 
-Ao observar um código-fonte, mesmo sem conhecer a linguagem a fundo, é possível distinguir palavras em inglês, como a palavra function, ou termos familiares criados pelo desenvolvedor. Uma regra importante na escrita do código-fonte é evitar o uso de acentuação nas instruções para prevenir erros de processamento. A acentuação só é utilizada nas mensagens de texto que serão exibidas diretamente para o usuário final.
+Ao observar um código-fonte, mesmo sem conhecer a linguagem a fundo, é possível distinguir palavras em inglês, como a palavra function, ou termos familiares criados pelo desenvolvedor. É comum evitar acentos e caracteres especiais nos nomes de variáveis, funções e outros identificadores, seguindo convenções de nomenclatura adotadas por muitas equipes. Entretanto, algumas linguagens, como Python e Java, permitem identificadores com caracteres Unicode. Nas mensagens exibidas ao usuário, podemos utilizar normalmente acentos e caracteres especiais.
 
 ![](./images/image_mvzmvg57_o2fk.webp)
 
@@ -47,14 +47,22 @@ Já quando ela atua como um interpretador, a dinâmica muda. Imagine que um estr
 
 ![](./images/image_mvzmz3n0_rqnm.webp)
 
-Linguagens como C++ e Java utilizam compiladores, enquanto Python e JavaScript utilizam interpretadores. É importante ressaltar que não há adaptação ou omissão na tradução normal de nenhum dos dois métodos. A tradução é sempre fiel ao código original. No entanto, como o interpretador executa o código linha por linha, ele é capaz de interromper a execução caso encontre um erro ou um risco de segurança no meio do processo. Já no código compilado, o binário é gerado de uma vez, o que pode facilitar a injeção de códigos maliciosos por hackers. Em linguagens interpretadas, não é possível inserir um vírus tradicional, embora existam outras vulnerabilidades, como o Cross-Site Scripting, onde scripts são injetados para tentar obter informações indevidas.
+Linguagens como C++ e Java utilizam compilação, enquanto Python e JavaScript também contam com mecanismos de compilação e interpretação, dependendo de suas implementações. Java, por exemplo, gera bytecode, executado pela JVM, que pode interpretar e compilar trechos do programa durante a execução. Python normalmente gera bytecode, executado pela máquina virtual da linguagem. JavaScript utiliza mecanismos de execução que incluem compilação JIT.
+
+A escolha entre compilação e interpretação não determina, por si só, a segurança de um programa. Vulnerabilidades podem ocorrer em qualquer linguagem, dependendo da implementação, das permissões, da arquitetura e dos controles de segurança utilizados.
 
 ![](./images/image_mvzn0zuu_pxg0.webp)
 
-## A Origem das Ferramentas de Tradução
-Tanto o compilador quanto o interpretador também são programas de computador e, portanto, foram escritos em alguma linguagem de programação. Filosoficamente, existe uma linguagem raiz que permitiu a criação das primeiras ferramentas de tradução. Essa linguagem é o Assembly, uma linguagem de montagem de baixo nível que permite programar e gerar código binário diretamente. Historicamente, os primeiros conceitos de linguagem de montagem remetem aos primórdios da computação com Charles Babbage e a primeira programadora da história, Ada Lovelace.
+> ## Nota Técnica Pós Explicação Básica
+>
+> Compiladores e interpretadores são mecanismos utilizados para traduzir ou executar programas. Dependendo da linguagem e da implementação, o código-fonte pode ser transformado previamente em código intermediário ou nativo, ou processado durante a execução. A distinção entre compilação e interpretação não é necessariamente uma divisão rígida entre linguagens.
 
-Através de linguagens de baixo nível, criamos as de alto nível. Por exemplo, os primeiros compiladores e interpretadores de linguagens modernas foram escritos na linguagem C. A linguagem C, por sua vez, foi criada originalmente em Assembly. Hoje em dia, é comum que o compilador de uma linguagem seja escrito na própria linguagem, como é o caso das versões atuais do compilador Java, que são escritas em Java.
+## A Origem das Ferramentas de Tradução
+Tanto o compilador quanto o interpretador também são programas de computador e, portanto, foram escritos em alguma linguagem de programação. Filosoficamente, existe uma linguagem raiz que permitiu a criação das primeiras ferramentas de tradução. Uma das primeiras formas de programação de baixo nível foi a linguagem de montagem, conhecida como Assembly. Ela utiliza instruções simbólicas associadas às operações do processador, que são traduzidas por um montador (assembler) para código de máquina. Seu desenvolvimento está relacionado à evolução dos primeiros computadores eletrônicos e das ferramentas de programação de baixo nível.
+
+Através de linguagens de baixo nível, criamos as de alto nível. Por exemplo, os primeiros compiladores e interpretadores de linguagens modernas foram escritos na linguagem C. A linguagem C foi desenvolvida por Dennis Ritchie nos laboratórios Bell, a partir da evolução de linguagens anteriores, especialmente B e BCPL. Suas primeiras implementações estiveram fortemente associadas à arquitetura dos computadores da época.
+
+Hoje em dia, é comum que o compilador de uma linguagem seja escrito na própria linguagem, como é o caso das versões atuais do compilador Java, que são escritas em Java.
 
 Atualmente, tratamos as principais linguagens de programação como linguagens de uso geral. É como se fossem idiomas diferentes: você pode pedir um pão em inglês, alemão ou italiano, e o significado final será o mesmo. Consequentemente, as máquinas também são de uso geral. Um notebook, um computador de mesa ou um tablet são capazes de rodar os programas criados, independentemente da linguagem escolhida, assumindo que não estamos lidando com hardwares extremamente específicos, como sistemas embarcados de aviões.
 
@@ -76,9 +84,9 @@ Para construir um programa, é necessário seguir cinco passos fundamentais.
 ## Plataformas de Desenvolvimento
 O conjunto de ferramentas escolhidas no processo de desenvolvimento forma o que chamamos de plataforma. Uma linguagem de programação está sempre atrelada a essas ferramentas. Por exemplo, se a escolha for trabalhar com Kotlin, será necessário um editor de texto, um compilador Kotlin e um ambiente de execução. Tudo isso compõe a plataforma de desenvolvimento para aquela aplicação.
 
-No caso do JavaScript, a plataforma pode ser formada pela própria linguagem, por um editor de código online e pelo navegador de internet, que possui um interpretador embutido para executar os scripts.
+No caso do JavaScript, a plataforma pode ser formada pela própria linguagem, por um editor de código online e pelo navegador de internet, que possui um *motor* JavaScript responsável por processar e executar os scripts.
 
-É importante destacar que existem vários fabricantes e opções de ferramentas no mercado. No ecossistema Java, por exemplo, o programador pode escolher utilizar o compilador OpenJDK em vez de outros disponíveis, além de selecionar o editor de texto de sua preferência. Ferramentas de construção de código também podem ser integradas a essa plataforma para gerenciar quais arquivos precisam ser compilados em conjunto, já que um arquivo de código frequentemente faz referência a vários outros, formando uma rede de dependências que o compilador precisa rastrear e traduzir.
+É importante destacar que existem vários fabricantes e opções de ferramentas no mercado. No ecossistema Java, por exemplo, o programador pode escolher uma distribuição do JDK baseada no OpenJDK, que inclui ferramentas como o compilador `javac`, além de bibliotecas e componentes necessários ao desenvolvimento e à execução das aplicações, além de selecionar o editor de texto de sua preferência. Ferramentas de construção de código também podem ser integradas a essa plataforma para gerenciar quais arquivos precisam ser compilados em conjunto, já que um arquivo de código frequentemente faz referência a vários outros, formando uma rede de dependências que o compilador precisa rastrear e traduzir.
 
 ![](./images/image_mvzn2zgv_scn0.webp)
 

@@ -70,20 +70,21 @@ Para consolidar esses conceitos, analisaremos a estruturação na linguagem Pyth
 Em Python, utilizamos a palavra reservada `def` (de *definition*), seguida do nome da função, parâmetros entre parênteses e dois pontos (`:`) para iniciar o bloco.
 
 ```python
-def quadrado(numero):
-    quadrado = numero * numero
-    return quadrado
 
-# A função quadrado produz um retorno e portanto pode ser usada como resultado de uma atribuição
+def calcular_quadrado(numero):
+    return numero * numero
+
+# A função retorna um valor que pode ser utilizado em uma atribuição.
 numero = float(input("Informe um número: "))
-quadrado = quadrado(numero)
-print(f"O quadrado de {numero} é {quadrado}")
+resultado = calcular_quadrado(numero)
+
+print(f"O quadrado de {numero} é {resultado}")
 ```
 Note que, após os dois pontos, a linha seguinte possui um recuo à direita. Essa **endentação** é obrigatória em Python. Ela indica à linguagem que aquele bloco pertence à função. Se o cursor voltar para a margem esquerda, o código não faz mais parte dela.
 
 Além disso, usamos o comando `return` para devolver o resultado, sinalizando o fim da execução da função.
 
-Um detalhe estrutural vital em Python é a **ordem de declaração**. A linguagem exige que as funções sejam declaradas antes de serem executadas. Tentar chamar `quadrado()` na primeira linha e defini-la no final fará o programa falhar. Portanto, declare suas funções no topo do arquivo e deixe a execução principal para o final.
+Um detalhe estrutural vital em Python é a **ordem de declaração**: o nome de uma função precisa estar definido no momento em que ela é chamada, ou seja, se o programa tentar executar `calcular_quadrado()` antes de encontrar sua definição, ocorrerá um erro. Uma organização bastante utilizada é declarar as funções primeiro e deixar o fluxo principal de execução para o final do arquivo.
 
 ## Conclusão
 

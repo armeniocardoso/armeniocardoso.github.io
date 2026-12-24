@@ -12,7 +12,7 @@ Vivemos uma transição fascinante: a consolidação de ferramentas clássicas (
 
 O primeiro passo para atuar profissionalmente com Java é preparar o ambiente de desenvolvimento, aproximando-se do fluxo corporativo. Utilizamos o Java SE, preferencialmente em versões LTS (como o Java 21), mas a linguagem exige um palco: o Ambiente de Desenvolvimento Integrado (IDE - Integrated Development Environment).
 
-O [IntelliJ IDEA](https://www.jetbrains.com/pt-br/idea/) consolidou-se como padrão da indústria. Embora existam alternativas como [Eclipse](https://eclipseide.org/) ou [NetBeans](https://netbeans.apache.org/front/main/index.html), a escolha do IntelliJ baseia-se em produtividade, integração e refatoração avançada, além da adoção massiva pelo mercado.
+O [IntelliJ IDEA](https://www.jetbrains.com/pt-br/idea/) é uma das IDEs mais relevantes e utilizadas no desenvolvimento profissional Java, oferecendo recursos avançados de produtividade, integração e refatoração. Embora existam alternativas como [Eclipse](https://eclipseide.org/) ou [NetBeans](https://netbeans.apache.org/front/main/index.html), a escolha do IntelliJ baseia-se em produtividade, integração e refatoração avançada, além da adoção massiva pelo mercado.
 
 ![](./images/slide-001.webp)
 
@@ -39,16 +39,16 @@ O argumento de que "aprende-se mais no Bloco de Notas" para memorizar sintaxe é
 
 É fundamental separar os conceitos: a IDE edita o código, mas quem constrói o projeto, gerencia dependências e empacota a aplicação é o *Build System*.
 
-No Java o Apache Maven é o padrão de mercado e independente da IDE, sua função é garantir padronização. Através do arquivo `pom.xml`, o Maven gerencia as bibliotecas externas.
+No ecossistema Java, o **[Apache Maven](https://maven.apache.org/)** é um dos sistemas de build mais utilizados. Independentemente da IDE, sua função é automatizar tarefas como compilação, execução de testes, empacotamento e gerenciamento de dependências. Outra alternativa bastante utilizada é o **[Gradle](https://gradle.org/)**.
 
-Essa padronização permite a reprodutibilidade do software: um projeto estruturado em Maven pode ser executado por qualquer desenvolvedor, use ele IntelliJ, Eclipse ou NetBeans. Essa universalidade viabiliza o trabalho em equipe e a integração contínua (CI/CD). Editores que não geram uma estrutura Maven válida isolam o desenvolvedor dos padrões da indústria.
+Essa padronização permite a reprodutibilidade do software: um projeto estruturado em Maven pode ser executado por qualquer desenvolvedor, use ele IntelliJ, Eclipse ou NetBeans. Essa universalidade viabiliza o trabalho em equipe e a integração contínua (CI/CD). A utilização de um sistema de build padronizado, como Maven ou Gradle, facilita a reprodução do processo de construção do projeto em diferentes ambientes. Isso permite que desenvolvedores utilizem IDEs distintas sem depender das configurações específicas de cada ferramenta.
 
 ## O Impacto da Inteligência Artificial no Ecossistema Java
 
 
 O mercado iniciou um processo irreversível de adoção de Inteligência Artificial no desenvolvimento e o Java não ficou para trás.
 
-A implementação de LLMs (Large Language Models) está presente no Java moderno: o ecossistema Spring, por exemplo, introduziu o **Spring AI** composto por bibliotecas projetadas para integrar aplicações Java a modelos como Llama e OpenAI. Isso posiciona o Java na liderança de aplicações corporativas impulsionadas por IA.
+A implementação de LLMs (Large Language Models) está presente no Java moderno: o ecossistema Spring, por exemplo, introduziu o **Spring AI** composto por bibliotecas projetadas para integrar aplicações Java a modelos como Llama e OpenAI. Isso amplia as possibilidades de utilização do Java no desenvolvimento de aplicações corporativas que incorporam recursos de Inteligência Artificial.
 
 Para utilizar essas ferramentas corretamente, precisamos entender a evolução da IA na Engenharia de Software:
 

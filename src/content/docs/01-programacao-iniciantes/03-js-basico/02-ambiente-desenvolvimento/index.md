@@ -13,7 +13,7 @@ No mercado atual, Engenheiros de Software não desenvolvem sistemas complexos em
 
 As IDEs são ferramentas de produtividade que transformam nossa interação com o código. Seu editor avançado oferece verificação em tempo real, colorização de sintaxe e preenchimento automático (*autocomplete*). Como engenheiros, focamos em resolver problemas lógicos, não em datilografia. A IDE assume o trabalho braçal de digitação e formatação, liberando nossa atenção para a arquitetura da solução.
 
-Além da edição, essas ferramentas possuem compilador ou interpretador integrado, viabilizando um recurso crítico: a depuração (*debugging*). Quando um erro ocorre, o depurador permite executar o programa passo a passo, verificar variáveis em tempo real e localizar falhas com precisão cirúrgica.
+Além da edição, essas ferramentas podem integrar compiladores, interpretadores e outros recursos do ambiente de desenvolvimento. Também oferecem suporte à depuração (debugging), permitindo executar o programa passo a passo, verificar variáveis e localizar falhas.
 
 Outro pilar fundamental é o controle de versões, que mantém um histórico detalhado do projeto. Se seguirmos um caminho lógico errado, o controle de versão permite o *rollback* — retornando o código de forma segura a um estado anterior funcional.
 
@@ -70,7 +70,7 @@ Por exemplo, ao digitar `let nome = prompt("Digite seu nome:");` no console, o n
 
 É crucial entender como o navegador lida com essas informações. A variável `nome` é guardada na memória temporária do programa, existindo apenas enquanto interagimos com a página atual. Se você atualizar a página (*refresh*) e tentar chamar `alert(nome)`, o sistema retornará um erro. A atualização reinicia o contexto e limpa a memória temporária completamente.
 
-Vale ressaltar a diferença entre essa memória e o conceito de *buffer*. O buffer é uma memória operacional para tarefas assíncronas, como transferência de arquivos pesados ou consultas a bancos de dados. Já a memória manipulada no console é a de execução do script, onde as variáveis nascem, são processadas e morrem junto com o ciclo de vida da página.
+Vale ressaltar a diferença entre essa memória e o conceito de *buffer*. Um buffer é uma região temporária de memória utilizada para armazenar dados durante operações de leitura, escrita ou transferência. Ele pode ser empregado tanto em operações síncronas quanto assíncronas. É comum, por exemplo, utilizar buffers durante a transmissão de arquivos ou o processamento de fluxos de dados. Já a memória manipulada no console é a de execução do script, onde as variáveis nascem, são processadas e morrem junto com o ciclo de vida da página.
 
 ## Conclusão
 

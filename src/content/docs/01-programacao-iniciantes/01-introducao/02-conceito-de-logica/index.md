@@ -10,7 +10,9 @@ Lógica é uma área de conhecimento bem antiga, que dialoga com a filosofia, a 
 
 ![](./images/image_mvwbxbjc_juv9.webp)
 
-Um dos primeiros pensadores da era antiga a tratar a lógica de forma mais metódica foi Sócrates: ele passava o conhecimento oralmente para seus discípulos,caminhando pelas ruas, praças e jardins. A lógica é um sistema usado para distinguir entre argumentos corretos e incorretos. Em um debate ou troca de informações, buscamos a argumentação nas frases. A lógica inclui o conjunto de princípios que, quando aplicados a argumentos, nos permitem demonstrar algo verdadeiro.
+Um dos primeiros pensadores da era antiga a tratar a lógica de forma mais metódica foi Sócrates: ele passava o conhecimento oralmente para seus discípulos,caminhando pelas ruas, praças e jardins. Entretanto, a sistematização da lógica formal é tradicionalmente associada a Aristóteles, que desenvolveu estudos sobre argumentos e silogismos.
+
+A lógica é um sistema usado para distinguir entre argumentos corretos e incorretos. Em um debate ou troca de informações, buscamos a argumentação nas frases. A lógica inclui o conjunto de princípios que, quando aplicados a argumentos, nos permitem demonstrar algo verdadeiro.
 
 Um exemplo clássico de sequência de ideias relacionadas é o seguinte: a primeira ideia é que Sócrates é um homem. A segunda ideia é que todos os homens são mortais. Consequentemente, Sócrates é mortal. Se ele é um homem e todos os homens são mortais, ele também é mortal. Esse é o princípio da lógica.
 
@@ -40,11 +42,11 @@ A instituição de ensino pode pedir para desenvolver um sistema de matrículas 
 
 ## Argumentos Dedutivos e Indutivos
 
-Temos também o conceito de argumentos indutivos e dedutivos. Um argumento dedutivo é a forma mais forte de raciocínio, porque sua conclusão necessariamente segue as suas premissas, desde que tenha sido construída apropriadamente e as premissas sejam incontestavelmente verdadeiras.
+Temos também o conceito de argumentos indutivos e dedutivos. Um argumento dedutivo é aquele em que a conclusão decorre necessariamente das premissas, quando a estrutura lógica do argumento é válida. Para que o argumento também seja considerado sólido, suas premissas precisam ser verdadeiras.
 
 Existe uma arte chamada **dialética**, que é a arte do debate. Uma pessoa pode ser tão habilidosa no debate que, usando argumentos falsos, consegue convencer os outros. Na economia e em outras áreas, a argumentação que usa premissas falsas é chamada de **falácia**. Um argumento dedutivo pode falhar se as premissas forem falsas.
 
-Um exemplo caricato para ilustrar isso: Kika é o nome de uma cachorrinha caramelo. Todos os cães são marrons. Portanto, Kika é marrom. A premissa de que todos os cães são marrons é falsa, o que torna a conclusão totalmente errada, mesmo sendo Kika uma cachorrinha caramelo. Precisamos ficar muito atentos a esse tipo de construção.
+Um exemplo caricato para ilustrar isso: Kika é uma cachorrinha. Todos os cães são marrons. Portanto, Kika é marrom. A estrutura desse argumento é válida: se as premissas fossem verdadeiras, a conclusão necessariamente também seria. Entretanto, a premissa de que todos os cães são marrons é falsa. Por isso, não podemos considerar o argumento sólido, mesmo que a conclusão, por coincidência, seja verdadeira no caso da Kika.
 
 Outro exemplo prático ocorreu em um laboratório de análises clínicas. Alguém afirmou que terça-feira era o dia de maior movimento. A chefia questionou e pediu dados que comprovassem essa afirmação. A afirmação era falsa, pois os dados mostraram que os dias de maior movimento variavam entre quarta-feira e sábado. A premissa inicial estava errada. O primeiro ponto importante é que precisamos questionar a grande maioria das premissas e buscar dados que apoiem as afirmações.
 
@@ -104,9 +106,9 @@ O operador NOT representa a negação. A missão dele não é encadear proposiç
 ![](./images/image_mvwcz64p_x49w.webp)
 
 
-O operador IMPLIES é a implicação ou condicional. Ele afirma que há uma correlação entre duas declarações, funcionando como a palavra **logo** em português. Se afirmamos que uma pessoa é engenheira química, **logo** ela pode fazer uma pós-graduação, estamos criando uma consequência. A segunda proposição é consequência da primeira. Essa é uma correlação unidirecional, o que significa que não podemos inverter a ordem lógica a partir da conclusão.
+O operador IMPLIES representa a implicação lógica ou condicional. Ele estabelece uma relação entre duas proposições, representada por "se P, então Q". Na lógica proposicional clássica, essa relação é falsa somente quando P é verdadeira e Q é falsa. Nos demais casos, é verdadeira. Se afirmamos que uma pessoa é engenheira química, **logo** ela pode fazer uma pós-graduação, estamos criando uma consequência. A segunda proposição é consequência da primeira. Essa é uma correlação unidirecional, o que significa que não podemos inverter a ordem lógica a partir da conclusão.
 
-O operador de equivalência, conhecido como **se e somente se**, é o operador bicondicional. Ele se comporta de maneira semelhante à implicação, mas atua de forma bidirecional. Isso significa que a segunda proposição é influenciada apenas pela primeira, e vice-versa. Se a primeira for verdadeira, a segunda é verdadeira. Se a primeira for falsa, a segunda será falsa, sem exceções.
+O operador de equivalência, conhecido como **se e somente se**, é o operador bicondicional. O bicondicional estabelece uma relação de equivalência entre duas proposições, representada por "P se e somente se Q". Ele é verdadeiro quando as duas proposições possuem o mesmo valor lógico: ambas verdadeiras ou ambas falsas. Quando possuem valores diferentes, o resultado é falso.
 
 ![](./images/image_mvwcxxev_741r.webp)
 

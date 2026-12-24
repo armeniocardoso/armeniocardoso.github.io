@@ -12,14 +12,15 @@ Para compreender o valor de Java, precisamos analisar seu processo de compilaç�
 
 Nós escrevemos o código-fonte em arquivos `.java`. Na compilação, o código passa pelo `javac` (Java Compiler). Em vez de gerar um executável engessado para Windows, Linux ou macOS, o compilador gera o **Bytecode**, armazenado em arquivos `.class`.
 
-A grande sacada é que o `.class` não é lido pelo sistema operacional, mas interpretado pela **Máquina Virtual Java (JVM - Java Virtual Machine)**. James Gosling e sua equipe perceberam que, em vez de criar compiladores para cada sistema, poderiam criar uma máquina virtual específica para cada um. Essa máquina virtual roda exatamente o mesmo código binário (Bytecode). Existe uma JVM para Windows, Mac, Linux e Mainframes, mas o código executável gerado é único. Essa arquitetura sustenta o lema: *"Write Once, Run Anywhere"* (Escreva uma vez, rode em qualquer lugar).
+A grande sacada é que o arquivo `.class` contém bytecode, que não é executado diretamente pelo sistema operacional. Ele é processado pela Máquina Virtual Java (JVM - Java Virtual Machine), que pode interpretar as instruções ou compilá-las dinamicamente para código nativo por meio do compilador JIT. Assim, a JVM adapta a execução às características do ambiente em que a aplicação está rodando. 
+
+James Gosling e sua equipe perceberam que, em vez de criar compiladores para cada sistema, poderiam criar uma máquina virtual específica para cada um. Essa máquina virtual roda exatamente o mesmo código binário (Bytecode). Existe uma JVM para Windows, Mac, Linux e Mainframes, mas o código executável gerado é único. Essa arquitetura sustenta o lema: *"Write Once, Run Anywhere"* (Escreva uma vez, rode em qualquer lugar).
 
 ### O Ecossistema: JDK e o Ambiente de Execução
 
 Para isso tudo funcionar precisamos do **JDK - Java Development Kit**: ele traz embutido o *Runtime* (Ambiente de Execução), que interage com a JVM e faz o programa rodar. O padrão ouro na Engenharia de Software é utilizar versões de suporte prolongado e dessa forma focaremos no JDK 21 LTS (*Long-Term Support*), que garante estabilidade, atualizações de segurança e confiabilidade por vários anos.
 
 ## Criando o Primeiro Projeto no IntelliJ IDEA
-
 
 Com o JDK 21 instalado, utilizaremos a IDE IntelliJ IDEA. Clique em *New Project*. Defina o nome do projeto e o local de salvamento (pasta no seu computador).
 
@@ -45,7 +46,7 @@ Para exibir uma mensagem, usamos `System.out.println`. O `System` representa o s
 
 Digite `sout` e pressione `Tab`. Dentro dos parênteses, abra aspas duplas (representando uma *String*) e digite: `"Hello Java World"`.
 
-Clique no ícone verde de execução ou use `Shift + F10`. A IDE acionará o compilador (`javac`), gerará o Bytecode e a JVM o executará, exibindo o resultado no terminal inferior.
+Clique no ícone verde de execução ou use `Shift + F10`. A IDE acionará o processo de compilação, que utilizará o `javac` para gerar o bytecode. Em seguida, a JVM carregará e executará o programa, interpretando as instruções e podendo compilá-las dinamicamente para código nativo. O resultado será exibido no terminal inferior.
 
 ```java
 
@@ -62,12 +63,6 @@ public class Teste {
 ```
 
 ## Interatividade: Capturando Dados com Scanner
-
-
-
-
-
-
 
 Para tornar o projeto interativo, comente a linha do `System.out.println` com `//`. O compilador a ignorará.
 
@@ -105,7 +100,7 @@ public class Teste {
 
 ## Conclusão
 
-Fomos além do "Hello World". Compreendemos que o Java compila para um Bytecode universal interpretado pela JVM, garantindo portabilidade. Vimos a importância do JDK e do Maven. Na prática, usamos a analogia dos conjuntos matemáticos para entender classes, dominamos o método `main` e criamos interatividade com `Scanner` e `System.in`. Com essa base, você está pronto para lógicas complexas. A Engenharia de Software recompensa quem entende os fundamentos.
+Fomos além do "Hello World". Compreendemos que o Java compila para bytecode, executado pela JVM por meio de interpretação e compilação dinâmica. Essa arquitetura permite a portabilidade das aplicações entre diferentes sistemas operacionais e plataformas compatíveis. Vimos a importância do JDK e do Maven. Na prática, usamos a analogia dos conjuntos matemáticos para entender classes, dominamos o método `main` e criamos interatividade com `Scanner` e `System.in`. Com essa base, você está pronto para lógicas complexas. A Engenharia de Software recompensa quem entende os fundamentos.
 
 ## Compartilhe Sua Experiência nos Comentários
 

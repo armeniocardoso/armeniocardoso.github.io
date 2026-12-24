@@ -75,15 +75,15 @@ O uso das chaves carrega uma bagagem histórica fascinante.
 
 ## O Uso Estratégico do Ponto e Vírgula
 
-Para finalizar, precisamos falar sobre o ponto e vírgula no JavaScript. No desenvolvimento web moderno, ele atua de forma quase decorativa. Se você omiti-lo, o código geralmente funcionará perfeitamente. Isso acontece porque os interpretadores modernos utilizam a inserção automática de ponto e vírgula, tornando a sintaxe tolerante a esquecimentos.
+Para finalizar, precisamos falar sobre o ponto e vírgula no JavaScript. No desenvolvimento web moderno, ele atua de forma quase decorativa. Se você omiti-lo, o código geralmente funcionará perfeitamente. Isso acontece porque a especificação ECMAScript define um mecanismo chamado Automatic Semicolon Insertion (ASI), pelo qual o JavaScript insere automaticamente pontos e vírgulas em determinadas situações durante a análise sintática do código.
 
 Por que, então, recomendamos o uso contínuo do ponto e vírgula?
 
-Porque você usará JavaScript em compilações mais estritas, onde a ausência do ponto e vírgula pode gerar comportamentos inesperados ou erros difíceis de rastrear.
+Porque o uso consistente de ponto e vírgula facilita a leitura e a padronização do código. Além disso, sua omissão em determinadas situações pode produzir resultados inesperados devido às regras de inserção automática da linguagem. Por isso, muitas equipes adotam o ponto e vírgula como convenção obrigatória.
 
 O objetivo é ensinar a sintaxe que garante sucesso sempre, evitando problemas de compilação no futuro. Mesmo que pareça decorativo no navegador, desenvolva o hábito profissional de adicioná-lo após cada comando. Ele funciona como um aviso claro de que aquela instrução específica foi encerrada.
 
-A única grande exceção — onde você **não** vai colocar ponto e vírgula — é após o fechamento de chaves de blocos estruturais (`if`, `for`, `function`). Como a própria chave já funciona como abertura ou fechamento de um conjunto de instruções, não faz sentido lógico colocar um ponto e vírgula para encerrar algo que a chave já delimitou.
+Em geral, não colocamos ponto e vírgula após o fechamento de blocos de controle, como `if`, `for` e `while` ou após a declaração de uma função. Entretanto, expressões que utilizam funções ou objetos podem exigir ponto e vírgula ao final. Por exemplo, uma função atribuída a uma variável é uma expressão e normalmente deve terminar com ponto e vírgula. Como a própria chave já funciona como abertura ou fechamento de um conjunto de instruções, não faz sentido lógico colocar um ponto e vírgula para encerrar algo que a chave já delimitou.
 
 ## Conclusão
 

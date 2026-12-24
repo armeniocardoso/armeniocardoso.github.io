@@ -1,6 +1,6 @@
 ---
 title: "Fundamentos do Java: Evolução e Orientação a Objetos"
-description: "Descubra a evolução do Java desde o Projeto Oak até o Java 21. Entenda seus pilares de orientação a objetos, segurança, sandbox e portabilidade corporativa."
+description: "Descubra a evolução do Java desde o Projeto Oak. Entenda seus pilares de orientação a objetos, segurança e portabilidade corporativa."
 ---
 
 A década de 1990 foi rica para a Engenharia de Software, marcando o nascimento de tecnologias que moldariam o mercado, como Python, PHP, JavaScript e o Java. Embora alguns rotulem o Java como "obsoleto", essa visão é totalmente desconectada da realidade.
@@ -25,7 +25,7 @@ Em mais de trinta anos Java evoluiu para um ecossistema vasto. Após a aquisiç�
 >
 > Sua missão como Engenheiro de Software é dominar esse círculo central o máximo possível, pois ele é comum e imutável em todas as versões. Se você domina o núcleo, não importa qual versão o mercado exigirá amanhã.
 
-Para estudo e aplicação corporativa, o **Java 21** (versão LTS - *Long Term Support*) é o equilíbrio ideal. Versões antigas estão obsoletas para novos projetos, e as mais recentes carecem de adoção massiva. O Java 21 une a estabilidade do núcleo às inovações das bordas (**Java 25 LTS** já precisa ser considerado em novos projetos e decisões de atualização).
+Para esta trilha, utilizaremos o **Java 21**, uma versão LTS (Long Term Support) que oferece uma base estável para estudo e desenvolvimento. A escolha de uma versão Java em projetos corporativos deve considerar o suporte disponível, a compatibilidade das bibliotecas, a infraestrutura existente e a política de atualização da organização. Versões LTS posteriores também devem ser consideradas em novos projetos e no planejamento de evolução tecnológica.
 
 ![](./images/slide-002.webp)
 
@@ -46,7 +46,7 @@ A OO busca resolver essa crise permitindo uma modularização nativa e superior.
 
 Além da orientação a objetos, o Java foi projetado para resolver dois desafios: segurança e portabilidade.
 
-Como o Projeto Oak visava decodificadores de TV de diversos fabricantes, o código precisava rodar em qualquer hardware. Nasceu o conceito de **portabilidade** e o lema *"Write Once, Run Anywhere"*. O código Java é compilado para um formato intermediário (Bytecode), interpretado pela Máquina Virtual Java (JVM), permitindo execução em Windows, Linux, macOS ou nuvem sem reescrita.
+Como o Projeto Oak visava decodificadores de TV de diversos fabricantes, o código precisava rodar em qualquer hardware. Nasceu o conceito de **portabilidade** e o lema *"Write Once, Run Anywhere"*. O código Java é compilado para um formato intermediário chamado bytecode, armazenado em arquivos `.class`. Esse bytecode é executado pela Máquina Virtual Java (JVM), que pode interpretá-lo ou compilá-lo dinamicamente para código nativo por meio de mecanismos como o JIT (Just-in-Time Compiler). Essa arquitetura permite executar a mesma aplicação em diferentes sistemas operacionais, desde que exista uma JVM compatível.
 
 A segurança é garantida por um mecanismo de isolamento de execução e gerenciamento estrito de memória.
 
@@ -80,7 +80,7 @@ O **Polimorfismo** atua junto à herança, permitindo que funcionalidades com o 
 
 A jornada da Linguagem Java, do modesto Projeto Oak à espinha dorsal de sistemas globais, prova sua resiliência arquitetural. Ao superar a programação procedural e abraçar a modularização da Orientação a Objetos, Java permitiu a construção de softwares escaláveis.
 
-Diferenciais como o isolamento do Sandbox, a portabilidade da JVM e a robustez do encapsulamento e polimorfismo mantêm seu núcleo relevante. Dominar o centro desses círculos concêntricos, utilizando versões consolidadas como o Java 21 ou 25 é o caminho seguro para uma carreira sólida.
+Diferenciais como a portabilidade da JVM e os recursos de orientação a objetos, incluindo encapsulamento e polimorfismo, mantêm a plataforma Java relevante para o desenvolvimento de aplicações corporativas. Dominar o centro desses círculos concêntricos, utilizando versões consolidadas como o Java 21 ou 25 é o caminho seguro para uma carreira sólida.
 
 ## Compartilhe Sua Experiência nos Comentários
 
