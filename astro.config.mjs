@@ -48,7 +48,12 @@ export default defineConfig({
         // CulturaTEC
         {
           label: 'CulturaTEC',
-          link: '/00-inicio/',
+          items: [
+            '00-inicio/01-institucional',
+            '00-inicio/02-presenca-digital',
+            '00-inicio/03-quem',
+            '00-inicio/04-como',
+          ]
         },
 
         // Programação para Iniciantes
@@ -60,12 +65,9 @@ export default defineConfig({
               label: "Introdução",
               items: [
                 '01-programacao-iniciantes/01-introducao/01-pensamento-computacional',
-                '01-programacao-iniciantes/01-introducao/02-quatro-pilares',
-                '01-programacao-iniciantes/01-introducao/03-atividades-desplugadas',
-                '01-programacao-iniciantes/01-introducao/04-logica',
-                '01-programacao-iniciantes/01-introducao/05-dominio-negocio',
-                '01-programacao-iniciantes/01-introducao/06-tipos-de-linguagens',
-                '01-programacao-iniciantes/01-introducao/07-indo-alem',
+                '01-programacao-iniciantes/01-introducao/02-conceito-de-logica',
+                '01-programacao-iniciantes/01-introducao/03-algoritmos',
+                '01-programacao-iniciantes/01-introducao/04-programacao',
               ],
             },
             {
