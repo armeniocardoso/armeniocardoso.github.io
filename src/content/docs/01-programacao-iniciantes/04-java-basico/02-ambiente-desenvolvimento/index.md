@@ -14,7 +14,7 @@ O primeiro passo para atuar profissionalmente com Java é preparar o ambiente de
 
 O [IntelliJ IDEA](https://www.jetbrains.com/pt-br/idea/) é uma das IDEs mais relevantes e utilizadas no desenvolvimento profissional Java, oferecendo recursos avançados de produtividade, integração e refatoração. Embora existam alternativas como [Eclipse](https://eclipseide.org/) ou [NetBeans](https://netbeans.apache.org/front/main/index.html), a escolha do IntelliJ baseia-se em produtividade, integração e refatoração avançada, além da adoção massiva pelo mercado.
 
-![](./images/slide-001.webp)
+![IntelliJ IDEA lidera o desenvolvimento Java com 68%](./images/slide-001.webp)
 
 
 O argumento de que "aprende-se mais no Bloco de Notas" para memorizar sintaxe é um mito. O mercado exige velocidade. Uma IDE oferece compilador em tempo real, depurador visual, autocompletar inteligente e análise estática. Privar-se disso atrasa seu desenvolvimento.

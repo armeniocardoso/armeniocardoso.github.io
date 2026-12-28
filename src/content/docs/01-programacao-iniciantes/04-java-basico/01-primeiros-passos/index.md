@@ -27,7 +27,7 @@ Em mais de trinta anos Java evoluiu para um ecossistema vasto. Após a aquisiç�
 
 Para esta trilha, utilizaremos o **Java 21**, uma versão LTS (Long Term Support) que oferece uma base estável para estudo e desenvolvimento. A escolha de uma versão Java em projetos corporativos deve considerar o suporte disponível, a compatibilidade das bibliotecas, a infraestrutura existente e a política de atualização da organização. Versões LTS posteriores também devem ser consideradas em novos projetos e no planejamento de evolução tecnológica.
 
-![](./images/slide-002.webp)
+![Distribuição de versões Java em produção: Java 21 com 40%](./images/slide-002.webp)
 
 ## O Paradigma Orientado a Objetos e a Modularização
 
