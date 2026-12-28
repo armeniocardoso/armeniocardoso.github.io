@@ -10,8 +10,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'CulturaTEC',
-      description:
-        'Tutoriais práticos de Engenharia de Software orientados a projetos.',
+      description: 'Tutoriais práticos de Engenharia de Software orientados a projetos.',
       components: {
         Footer: './src/components/CustomFooter.astro',
       },
@@ -39,6 +38,25 @@ export default defineConfig({
           icon: 'instagram',
           label: 'Instagram',
           href: 'https://www.instagram.com/culturatec_engsoft',
+        },
+      ],
+      
+      head: [
+        {
+          tag: 'script',
+          attrs: {
+            async: true,
+            src: `https://www.googletagmanager.com/gtag/js?id=GTM-NHD6VH9M`,
+          },
+        },
+        {
+          tag: 'script',
+          content: `
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'GTM-NHD6VH9M');
+          `,
         },
       ],
 
